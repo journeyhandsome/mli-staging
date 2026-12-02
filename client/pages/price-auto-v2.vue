@@ -210,6 +210,7 @@
     data() {
 			return {
         totalPrice: '',
+        priceUnavailable: false,
         notForPrinting: true,
         isDefault: true,
         priceFields: {
@@ -367,7 +368,7 @@
         } else {
           this.resultFields.extra.show = false;
         }
-        if (accommodation != "no" && age != "under_18") {
+        if (accommodation != "no" && age == "over_18") {
           var placement = 0;
           var price_per_week = 0;
           var accommodation_name = '';
@@ -382,7 +383,7 @@
               placement = 350;
               extra_day = 63;
 
-              if (week < 4){
+              if (week <= 4){
                 price_per_week = 451;
               } else {
                 price_per_week = 409;
@@ -395,7 +396,7 @@
               placement = 350;
               extra_day = 60;
 
-              if (week < 4){
+              if (week <= 4){
                 price_per_week = 397;
               } else {
                 price_per_week = 376;
@@ -468,10 +469,11 @@
           this.resultFields.housing_placement.value = "$" + placement;
 
         } 
-        else if (accommodation != "no" && age != "over_18"){
+        else if (accommodation != "no" && age == "under_18"){
 
           var placement = 0;
-          var price_per_week = 0;
+          // var price_per_week = 0;
+          var price_per_week = null;
           var accommodation_name = '';
           var accommodation_name_jp = '';
           var text = '';
@@ -484,12 +486,12 @@
               placement = 350;
               extra_day = 72;
 
-              if (week < 4){
+              if (week >= 1 && week <= 4) {
                 price_per_week = 496;
-              } else {
+              } else if (week >= 5 && week <= 12) {
                 price_per_week = 450;
               }
-            break;
+              break;
             case "home_two":
               accommodation_name = "Homestay(Shared)";
               accommodation_name_jp = "ホームステイ(シェアルーム)";
@@ -497,12 +499,12 @@
               placement = 350;
               extra_day = 65;
 
-              if (week < 4){
+              if (week >= 1 && week <= 4) {
                 price_per_week = 437;
-              } else {
+              } else if (week >= 5 && week <= 12) {
                 price_per_week = 413;
               }
-            break;
+              break;
             case "one":
               accommodation_name = "Dormitory (Private Room)";
               accommodation_name_jp = "寮（1人部屋）";
@@ -512,10 +514,10 @@
 
               if (week >= 1 && week <= 4) {
                 price_per_week = 649;
-              } else {
+              } else if (week >= 5 && week <= 12) {
                 price_per_week = 615;
               }
-            break;
+              break;
             case "two":
               accommodation_name = "Dormitory (Shared-2 Room)";
               accommodation_name_jp = "寮（2人部屋）";
@@ -525,10 +527,10 @@
 
               if (week >= 1 && week <= 4) {
                 price_per_week = 490;
-              } else {
+              } else if (week >= 5 && week <= 12) {
                 price_per_week = 438;
               }
-            break;
+              break;
             case "four":
               accommodation_name = "Dormitory (Shared-4 Room)"
               accommodation_name_jp = "寮（4人部屋）";
@@ -538,30 +540,54 @@
 
               if (week >= 1 && week <= 4) {
                 price_per_week = 359;
-              } else {
+              } else if (week >= 5 && week <= 12) {
                 price_per_week = 330;
               }
-            break;
+              break;
             default:
               text = "手配の必要なし";
               price_per_week = 0;
           }
 
+            if (price_per_week === null) {
+              this.resultFields.housing_rent.value =
+                "Please contact us for a quote";
+
+              this.resultFields.housing_placement.value =
+                "$" + placement;
+
+              this.totalPrice = '';
+              total_price = 0;
+
+            } else {
+              if (transport != 'yes' ) {
+                placement = placement + 30;
+              }
+
+              var extra_day = extra_day * extra 
+              var total_stay = price_per_week * week 
+              total_price += total_stay  + placement + extra_day + 300; //300 Security Desposit
+
+              this.totalPrice = total_price;
+              this.resultFields.housing_rent.value = "$" + total_stay;
+              this.resultFields.housing_placement.value = "$" + placement;
+            }
+
           // if (accommodation != 'no' && transport != 'yes' ) {
           //   placement = placement + 30;
           // }
           
-          if (transport != 'yes' ) {
-            placement = placement + 30;
-          }
+            // if (transport != 'yes' ) {
+            //   placement = placement + 30;
+            // }
 
-          var extra_day = extra_day * extra 
-          var total_stay = price_per_week * week 
-          total_price += total_stay  + placement + extra_day + 300; //300 Security Desposit
+            // var extra_day = extra_day * extra 
+            // var total_stay = price_per_week * week 
+            // total_price += total_stay  + placement + extra_day + 300; //300 Security Desposit
 
-          this.totalPrice = total_price;
-          this.resultFields.housing_rent.value = "$" + total_stay;
-          this.resultFields.housing_placement.value = "$" + placement;
+            // this.totalPrice = total_price;
+            // this.resultFields.housing_rent.value = "$" + total_stay;
+            // this.resultFields.housing_placement.value = "$" + placement;
         }
         
         else {
