@@ -23,7 +23,7 @@
         "subtitle": [
           "Il costo della tassa scolastica varia in base al programma scelto e alla durata.<br /> Più a lungo decidi di studiare ad MLI, minore sarà il costo da sostenere."
         ],
-        "image": "/images/prices/price/PRICE_CHART_WEB_JAN06.jpg",
+        "image": "/images/prices/price/PRICE_CHART_WEB_2027.jpg",
         "description": [
           "<b>D&R</b>",
           "<b>D1: Posso pagare le tasse con carta di credito?</b><br /><b>R1:</b> Sì, puoi pagare con carta di credito. Tuttavia verrà aggiunta una commissione del 4%.",
@@ -56,33 +56,33 @@
                 ],
                 [
                   "1 week",
-                  "$436",
-                  "$384"
+                  "$451",
+                  "$397"
                 ],
                 [
                   "2 weeks",
-                  "$872",
-                  "$768"
+                  "$902",
+                  "$794"
                 ],
                 [
                   "3 weeks",
-                  "$1,308",
-                  "$1,152"
+                  "$1,353",
+                  "$1,191"
                 ],
                 [
                   "4 weeks",
-                  "$1,744",
-                  "$1,536"
+                  "$1,804",
+                  "$1,588"
                 ],
                 [
                   "8 weeks",
-                  "$3,160",
-                  "$2,904"
+                  "$3,272",
+                  "$3,008"
                 ],
                 [
                   "12 weeks",
-                  "$4,740",
-                  "$4,356"
+                  "$4,908",
+                  "$4,512"
                 ]
               ]
             }
@@ -107,39 +107,39 @@
                 ],
                 [
                   "1 week",
-                  "$570",
-                  "$430",
-                  "$315"
+                  "$590",
+                  "$445",
+                  "$326"
                 ],
                 [
                   "2 weeks",
-                  "$1,140",
-                  "$860",
-                  "$630"
+                  "$1,180",
+                  "$890",
+                  "$652"
                 ],
                 [
                   "3 weeks",
-                  "$1,710",
-                  "$1,290",
-                  "$945"
+                  "$1,770",
+                  "$1,335",
+                  "$978"
                 ],
                 [
                   "4 weeks",
-                  "$2,280",
-                  "$1,720",
-                  "$1,260"
+                  "$2,360",
+                  "$1,780",
+                  "$1,304"
                 ],
                 [
                   "8 weeks",
-                  "$4,320",
-                  "$3,080",
-                  "$2,320"
+                  "$4,472",
+                  "$3,184",
+                  "$2,400"
                 ],
                 [
                   "12 weeks",
-                  "$6,480",
-                  "$4,620",
-                  "$3,480"
+                  "$6,708",
+                  "$4,776",
+                  "$3,600"
                 ]
               ]
             },
@@ -178,18 +178,18 @@
         "title": "1 mese(4 settimane)",
         "items": [
           "Tassa di registrazione: $150",
-          "Tassa di iscrizione: $1,220",
-          "Alloggio: $1,630（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
-          "<span class='total'>Totale : $3,000</span>"
+          "Tassa di iscrizione: $1,272",
+          "Alloggio: $1,704（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
+          "<span class='total'>Totale : $3,126</span>"
         ]
       },
       {
         "title": "1 Anno (48 settimane)",
         "items": [
           "Tassa di registrazione: $150",
-          "Tassa di iscrizione : $10,032",
-          "Alloggio: $13,810（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
-          "<span class='total'>Totale : $23,992</span>"
+          "Tassa di iscrizione : $10,464",
+          "Alloggio: $13,840（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
+          "<span class='total'>Totale : $24,454</span>"
         ]
       }
     ]

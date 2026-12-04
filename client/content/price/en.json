@@ -23,7 +23,7 @@
         "subtitle": [
           "The price will change depending on your course and the duration of your stay.<br />The longer you study at MLI, the bigger the discount."
         ],
-        "image": "/images/prices/price/PRICE_CHART_WEB_JAN06.jpg",
+        "image": "/images/prices/price/PRICE_CHART_WEB_2027.jpg",
         "link": [
           "<b>Q&A</b>",
           "<b>Q1: Can I pay the fees by credit card? </b> <br /><b>A1:</b> Yes, you may pay your fees by credit card. However, a 4% service charge will be added.",
@@ -85,33 +85,33 @@
                 ],
                 [
                   "1 week",
-                  "$436",
-                  "$384"
+                  "$451",
+                  "$397"
                 ],
                 [
                   "2 weeks",
-                  "$872",
-                  "$768"
+                  "$902",
+                  "$794"
                 ],
                 [
                   "3 weeks",
-                  "$1,308",
-                  "$1,152"
+                  "$1,353",
+                  "$1,191"
                 ],
                 [
                   "4 weeks",
-                  "$1,744",
-                  "$1,536"
+                  "$1,804",
+                  "$1,588"
                 ],
                 [
                   "8 weeks",
-                  "$3,160",
-                  "$2,904"
+                  "$3,272",
+                  "$3,008"
                 ],
                 [
                   "12 weeks",
-                  "$4,740",
-                  "$4,356"
+                  "$4,908",
+                  "$4,512"
                 ]
               ]
             }
@@ -136,39 +136,39 @@
                 ],
                 [
                   "1 week",
-                  "$570",
-                  "$430",
-                  "$315"
+                  "$590",
+                  "$445",
+                  "$326"
                 ],
                 [
                   "2 weeks",
-                  "$1,140",
-                  "$860",
-                  "$630"
+                  "$1,180",
+                  "$890",
+                  "$652"
                 ],
                 [
                   "3 weeks",
-                  "$1,710",
-                  "$1,290",
-                  "$945"
+                  "$1,770",
+                  "$1,335",
+                  "$978"
                 ],
                 [
                   "4 weeks",
-                  "$2,280",
-                  "$1,720",
-                  "$1,260"
+                  "$2,360",
+                  "$1,780",
+                  "$1,304"
                 ],
                 [
                   "8 weeks",
-                  "$4,320",
-                  "$3,080",
-                  "$2,320"
+                  "$4,472",
+                  "$3,184",
+                  "$2,400"
                 ],
                 [
                   "12 weeks",
-                  "$6,480",
-                  "$4,620",
-                  "$3,480"
+                  "$6,708",
+                  "$4,776",
+                  "$3,600"
                 ]
               ]
             },
@@ -207,18 +207,18 @@
         "title": "1 month (4 weeks)",
         "items": [
           "Initial(Processing) Fee : $150",
-          "Tuition : $1,220",
-          "Housing (Dormitory : Quad Rent + Placement Fee + Airport Pickup - one way):  $1,630",
-          "<span class='total'>Total : $3,000</span>"
+          "Tuition : $1,272",
+          "Housing (Dormitory : Quad Rent + Placement Fee + Airport Pickup - one way):  $1,704",
+          "<span class='total'>Total : $3,126</span>"
         ]
       },
       {
         "title": "1 year (48 weeks)",
         "items": [
           "Initial(Processing) fee : $150",
-          "Tuition : $10,032",
-          "Housing (Dormitory : Quad Rent + Placement Fee + Airport Pickup - one way):  $13,810",
-          "<span class='total'>Total : $23,992</span>"
+          "Tuition : $10,464",
+          "Housing (Dormitory : Quad Rent + Placement Fee + Airport Pickup - one way):  $13,840",
+          "<span class='total'>Total : $24,454</span>"
         ]
       }
     ]
