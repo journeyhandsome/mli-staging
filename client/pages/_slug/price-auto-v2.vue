@@ -72,8 +72,11 @@
                         <template v-else-if="text_td.key == 'housing_rent'">
                           <td v-if="text_td.title">{{ text_td.title }} {{week}} {{weekText}} [{{ accommodationNameJp }}]</td>
                         </template>
+                        <template v-else-if="text_td.key == 'extra'">
+                          <td v-if="text_td.title">{{ text_td.title }} [{{extra}}]</td>
+                        </template>
                         <template v-else>
-                          <td v-if="text_td.title">{{ text_td.title }}</td>
+                          <td v-if="text_td.title">{{ text_td.title }} <br/> {{ text_td.note }} </td>
                         </template>
                         <td>{{ resultFields[text_td.key].value }}</td>
                     </template>
@@ -322,24 +325,24 @@
       // },
       computePrice: function(e) {
         const { course, week, extra, visa, age, accommodation, transport } = this.priceFields;
-        let price = 318;
+        let price = 305;
 
         if (!course || !week || week < 1 || week > 52) {
           return false;
         }
 
         if (week >= 1 && week <= 4) {
-          price = 318;
+          price = 305;
         } else if (week >= 5 && week <= 12) {
-          price = 259;
+          price = 249;
         } else if (week == 13) {
-          price = 248;
+          price = 238;
         } else if (week >= 14 && week <= 24) {
-          price = 236;
+          price = 226;
         } else if (week >= 25 && week <= 36) {
-          price = 227;
-        } else {
           price = 218;
+        } else {
+          price = 209;
         }
 
         var cal_week_total = price * week;
@@ -367,6 +370,7 @@
         } else {
           this.resultFields.extra.show = false;
         }
+        
         if (accommodation != "no" && age != "under_18") {
           var placement = 0;
           var price_per_week = 0;
@@ -379,69 +383,69 @@
               accommodation_name = "Homestay(Private)";
               accommodation_name_jp = "ホームステイ(1人部屋)";
               text = "ホームステイ（1人部屋）";
-              placement = 350;
+              placement = 300;
               extra_day = 63;
 
-              if (week <= 4){
-                price_per_week = 451;
+              if (week < 4){
+                price_per_week = 436;
               } else {
-                price_per_week = 409;
+                price_per_week = 395;
               }
             break;
             case "home_two":
               accommodation_name = "Homestay(Shared)";
               accommodation_name_jp = "ホームステイ(シェアルーム)";
               text = "ホームステイ（シェアルーム）";
-              placement = 350;
-              extra_day = 60;
+              placement = 300;
+              extra_day = 55;
 
-              if (week <= 4){
-                price_per_week = 397;
+              if (week < 4){
+                price_per_week = 384;
               } else {
-                price_per_week = 376;
+                price_per_week = 363;
               }
             break;
             case "one":
               accommodation_name = "Dormitory (Private Room)";
               accommodation_name_jp = "寮（1人部屋）";
               text = "寮（1人部屋）";
-              placement = 230;
-              extra_day = 88;
+              placement = 200;
+              extra_day = 85;
 
               if (week >= 1 && week <= 4) {
-                price_per_week = 590;
+                price_per_week = 570;
               } else if (week >= 5 && week <= 12) {
-                price_per_week = 559;
+                price_per_week = 540;
               } else {
-                price_per_week = 543;
+                price_per_week = 525;
               }
             break;
             case "two":
               accommodation_name = "Dormitory (Shared-2 Room)";
               accommodation_name_jp = "寮（2人部屋）";
               text = "寮（2人部屋）";
-              placement = 230;
-              extra_day = 67;
+              placement = 200;
+              extra_day = 65;
 
               if (week >= 1 && week <= 4) {
-                price_per_week = 445;
+                price_per_week = 430;
               } else if (week >= 5 && week <= 12) {
-                price_per_week = 398;
+                price_per_week = 385;
               } else {
-                price_per_week = 378;
+                price_per_week = 365;
               }
             break;
             case "four":
               accommodation_name = "Dormitory (Shared-4 Room)"
               accommodation_name_jp = "寮（4人部屋）";
               text = "寮（4人部屋）";
-              placement = 230;
-              extra_day = 52;
+              placement = 200;
+              extra_day = 50;
 
               if (week >= 1 && week <= 4) {
-                price_per_week = 326;
+                price_per_week = 315;
               } else if (week >= 5 && week <= 12) {
-                price_per_week = 300;
+                price_per_week = 290;
               } else {
                 price_per_week = 280;
               }
@@ -454,7 +458,7 @@
           // if (accommodation != 'no' && transport != 'yes' ) {
           //   placement = placement + 30;
           // }
-
+          
           if (transport != 'yes' ) {
             placement = placement + 30;
           }
@@ -481,65 +485,71 @@
               accommodation_name = "Homestay(Private)";
               accommodation_name_jp = "ホームステイ(1人部屋)";
               text = "ホームステイ（1人部屋）";
-              placement = 350;
-              extra_day = 72;
+              placement = 300;
+              extra_day = 70;
 
-              if (week <= 4){
-                price_per_week = 496;
+              if (week < 4){
+                price_per_week = 480;
               } else {
-                price_per_week = 450;
+                price_per_week = 435;
               }
             break;
             case "home_two":
               accommodation_name = "Homestay(Shared)";
               accommodation_name_jp = "ホームステイ(シェアルーム)";
               text = "ホームステイ（シェアルーム）";
-              placement = 350;
-              extra_day = 65;
+              placement = 300;
+              extra_day = 60;
 
-              if (week <= 4){
-                price_per_week = 437;
+              if (week < 4){
+                price_per_week = 422;
               } else {
-                price_per_week = 413;
+                price_per_week = 399;
               }
             break;
             case "one":
               accommodation_name = "Dormitory (Private Room)";
               accommodation_name_jp = "寮（1人部屋）";
               text = "寮（1人部屋）";
-              placement = 230;
-              extra_day = 97;
+              placement = 200;
+              extra_day = 90;
 
               if (week >= 1 && week <= 4) {
-                price_per_week = 649;
+                price_per_week = 627;
+              } else if (week >= 5 && week <= 12) {
+                price_per_week = 594;
               } else {
-                price_per_week = 615;
+                price_per_week = 525;
               }
             break;
             case "two":
               accommodation_name = "Dormitory (Shared-2 Room)";
               accommodation_name_jp = "寮（2人部屋）";
               text = "寮（2人部屋）";
-              placement = 230;
-              extra_day = 74;
+              placement = 200;
+              extra_day = 66;
 
               if (week >= 1 && week <= 4) {
-                price_per_week = 490;
+                price_per_week = 473;
+              } else if (week >= 5 && week <= 12) {
+                price_per_week = 424;
               } else {
-                price_per_week = 438;
+                price_per_week = 365;
               }
             break;
             case "four":
               accommodation_name = "Dormitory (Shared-4 Room)"
               accommodation_name_jp = "寮（4人部屋）";
               text = "寮（4人部屋）";
-              placement = 230;
-              extra_day = 57;
+              placement = 200;
+              extra_day = 55;
 
               if (week >= 1 && week <= 4) {
-                price_per_week = 359;
+                price_per_week = 347;
+              } else if (week >= 5 && week <= 12) {
+                price_per_week = 319;
               } else {
-                price_per_week = 330;
+                price_per_week = 280;
               }
             break;
             default:
@@ -562,8 +572,7 @@
           this.totalPrice = total_price;
           this.resultFields.housing_rent.value = "$" + total_stay;
           this.resultFields.housing_placement.value = "$" + placement;
-        }
-        
+        } 
         else {
           this.resultFields.housing_placement.show = false;
           this.resultFields.housing_rent.show = false;
@@ -586,9 +595,9 @@
         this.accommodationName = accommodation_name;
         this.accommodationNameJp = accommodation_name_jp;
         this.week = week;
+        this.weekText = week_text;
         this.extra = extra;
         this.extraDay = extra_day;
-        this.weekText = week_text;
         this.totalPrice = total_price;
         this.toggleCompute();
       },
@@ -612,6 +621,7 @@
       }
     },
     mounted() {
+      // this.$refs.ref_transport[0].disabled = true;
       helpers.setToken('utm_source', this.$route.query.utm_source);
     }
 	}

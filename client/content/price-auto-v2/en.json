@@ -1,8 +1,8 @@
 {
-  "pageTitle": "Price Calculator 2027 | Mentor Language Institute",
+  "pageTitle": "Price Calculator 2026 | Mentor Language Institute",
   "pageDescription": "You can calculate the price of your English studies by answering the questions below.",
   "defaultText": {
-    "title": "Price Calculator 2027",
+    "title": "Price Calculator 2026",
     "subtitle": "You can calculate the price of your English studies by answering the questions below.",
     "lists": [
       {
@@ -329,7 +329,7 @@
     "buttonName": "Calculate"
   },
   "resultText": {
-    "title": "Price Calculator 2027",
+    "title": "Price Calculator 2026",
     "name": "Total Fees are...",
     "subtitle": [
       "Caculator for all fees."

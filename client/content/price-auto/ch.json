@@ -1,8 +1,8 @@
 {
-  "pageTitle": "价格计算 2026 | Mentor Language Institute",
+  "pageTitle": "价格计算 2025 | Mentor Language Institute",
   "pageDescription": "您可以通过回答以下问题来计算英语学习的价格。",
   "defaultText": {
-    "title": "价格计算 2026",
+    "title": "价格计算 2025",
     "subtitle": "您可以通过回答以下问题来计算英语学习的价格。",
     "lists": [
       {
@@ -329,7 +329,7 @@
     "buttonName": "計算"
   },
   "resultText": {
-    "title": "价格计算 2026",
+    "title": "价格计算 2025",
     "name": "Total amount ...",
     "subtitle": [],
     "breakdown": {
