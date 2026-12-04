@@ -23,7 +23,7 @@
         "subtitle": [
           "Der Preis variiert anhand deines gewählten Kurses und der Länge deines Aufenthalts.<br /> Je länger du am MLI studierst, desto grösser ist dein Rabatt."
         ],
-        "image": "/images/prices/price/PRICE_CHART_WEB_JAN06.jpg",
+        "image": "/images/prices/price/PRICE_CHART_WEB_2027.jpg",
         "description": [
           "<b>F&A</b>",
           "<b>F1: Kann ich die Gebühren mit Kreditkarte bezahlen? </b><br /><b>A1:</b> Ja, Sie können Ihre Gebühren mit Kreditkarte bezahlen. Es wird jedoch eine Servicegebühr von 4 % hinzugefügt.",
@@ -56,33 +56,33 @@
                 ],
                 [
                   "1 Woche",
-                  "$436",
-                  "$384"
+                  "$451",
+                  "$397"
                 ],
                 [
                   "2 Wochen",
-                  "$872",
-                  "$768"
+                  "$902",
+                  "$794"
                 ],
                 [
                   "3 Wochen",
-                  "$1,308",
-                  "$1,152"
+                  "$1,353",
+                  "$1,191"
                 ],
                 [
                   "4 Wochen",
-                  "$1,744",
-                  "$1,536"
+                  "$1,804",
+                  "$1,588"
                 ],
                 [
                   "8 Wochen",
-                  "$3,160",
-                  "$2,904"
+                  "$3,272",
+                  "$3,008"
                 ],
                 [
                   "12 Wochen",
-                  "$4,740",
-                  "$4,356"
+                  "$4,908",
+                  "$4,512"
                 ]
               ]
             }
@@ -107,39 +107,39 @@
                 ],
                 [
                   "1 Woche",
-                  "$570",
-                  "$430",
-                  "$315"
+                  "$590",
+                  "$445",
+                  "$326"
                 ],
                 [
                   "2 Wochen",
-                  "$1,140",
-                  "$860",
-                  "$630"
+                  "$1,180",
+                  "$890",
+                  "$652"
                 ],
                 [
                   "3 Wochen",
-                  "$1,710",
-                  "$1,290",
-                  "$945"
+                  "$1,770",
+                  "$1,335",
+                  "$978"
                 ],
                 [
                   "4 Wochen",
-                  "$2,280",
-                  "$1,720",
-                  "$1,260"
+                  "$2,360",
+                  "$1,780",
+                  "$1,304"
                 ],
                 [
                   "8 Wochen",
-                  "$4,320",
-                  "$3,080",
-                  "$2,320"
+                  "$4,472",
+                  "$3,184",
+                  "$2,400"
                 ],
                 [
                   "12 Wochen",
-                  "$6,480",
-                  "$4,620",
-                  "$3,480"
+                  "$6,708",
+                  "$4,776",
+                  "$3,600"
                 ]
               ]
             },
@@ -178,18 +178,18 @@
         "title": "1 Monat (4 Wochen)",
         "items": [
           "Erstgebühren : $150",
-          "Studiengebühr : $1,220",
-          "Unterkunft : $1,630（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
-          "<span class='total'>Total : $3,000</span>"
+          "Studiengebühr : $1,272",
+          "Unterkunft : $1,704（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
+          "<span class='total'>Total : $3,126</span>"
         ]
       },
       {
         "title": "1 Jahr (48 Wochen)",
         "items": [
           "Erstgebühren : $150",
-          "Studiengebühr : $10,032",
-          "Unterkunft : $13,810（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway）",
-          "<span class='total'>Total : $23,992</span>"
+          "Studiengebühr : $10,464",
+          "Unterkunft : $13,840（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway）",
+          "<span class='total'>Total : $24,454</span>"
         ]
       }
     ]

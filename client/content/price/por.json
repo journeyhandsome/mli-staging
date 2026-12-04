@@ -23,7 +23,7 @@
         "subtitle": [
           "O preço vai mudar dependendo do seu curso e da duração da sua estadia.<br /> Quanto mais você estudar na MLI, maior será o desconto."
         ],
-        "image": "/images/prices/price/PRICE_CHART_WEB_JAN06.jpg",
+        "image": "/images/prices/price/PRICE_CHART_WEB_2027.jpg",
         "link": [
           "<b>P&R</b>",
           "<b>P1: Posso pagar as taxas com cartão de crédito? </b><br /><b>R1:</b> Sim, você pode pagar com cartão de crédito. No entanto, será acrescentada uma taxa de serviço de 4%.",
@@ -85,33 +85,33 @@
                 ],
                 [
                   "1 week",
-                  "$436",
-                  "$384"
+                  "$451",
+                  "$397"
                 ],
                 [
                   "2 weeks",
-                  "$872",
-                  "$768"
+                  "$902",
+                  "$794"
                 ],
                 [
                   "3 weeks",
-                  "$1,308",
-                  "$1,152"
+                  "$1,353",
+                  "$1,191"
                 ],
                 [
                   "4 weeks",
-                  "$1,744",
-                  "$1,536"
+                  "$1,804",
+                  "$1,588"
                 ],
                 [
                   "8 weeks",
-                  "$3,160",
-                  "$2,904"
+                  "$3,272",
+                  "$3,008"
                 ],
                 [
                   "12 weeks",
-                  "$4,740",
-                  "$4,356"
+                  "$4,908",
+                  "$4,512"
                 ]
               ]
             }
@@ -136,39 +136,39 @@
                 ],
                 [
                   "1 week",
-                  "$570",
-                  "$430",
-                  "$315"
+                  "$590",
+                  "$445",
+                  "$326"
                 ],
                 [
                   "2 weeks",
-                  "$1,140",
-                  "$860",
-                  "$630"
+                  "$1,180",
+                  "$890",
+                  "$652"
                 ],
                 [
                   "3 weeks",
-                  "$1,710",
-                  "$1,290",
-                  "$945"
+                  "$1,770",
+                  "$1,335",
+                  "$978"
                 ],
                 [
                   "4 weeks",
-                  "$2,280",
-                  "$1,720",
-                  "$1,260"
+                  "$2,360",
+                  "$1,780",
+                  "$1,304"
                 ],
                 [
                   "8 weeks",
-                  "$4,320",
-                  "$3,080",
-                  "$2,320"
+                  "$4,472",
+                  "$3,184",
+                  "$2,400"
                 ],
                 [
                   "12 weeks",
-                  "$6,480",
-                  "$4,620",
-                  "$3,480"
+                  "$6,708",
+                  "$4,776",
+                  "$3,600"
                 ]
               ]
             },
@@ -207,18 +207,18 @@
         "title": "1 mês (4 semanas)",
         "items": [
           "Taxa Inicial: $150",
-          "Matrícula: $1,220",
-          "Habitação: $1,630（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
-          "<span style=\"color: #ff0000; font-weight: bold; \">Total : $3,000</span>"
+          "Matrícula: $1,272",
+          "Habitação: $1,704（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
+          "<span style=\"color: #ff0000; font-weight: bold; \">Total : $3,126</span>"
         ]
       },
       {
         "title": "1 ano (48 semanas)",
         "items": [
           "Taxa inicial: $150",
-          "Tuition : $10,032",
-          "Habitação: $13,810（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
-          "<span style=\"color: #ff0000; font-weight: bold; \">Total : $23,992</span>"
+          "Tuition : $10,464",
+          "Habitação: $13,840（Dormitory : Quad Rent + Placement Fee + Airport Pickup- oneway)",
+          "<span style=\"color: #ff0000; font-weight: bold; \">Total : $24,454</span>"
         ]
       }
     ]
