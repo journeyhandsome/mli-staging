@@ -8,7 +8,7 @@
     <div class="row">
       <div class="col-lg-6 calendar" v-for="(info, index) in details.calendar" :key="`calendar-${index}`">
         <h2>{{ info.year }}</h2>
-        <img :src="`/assets${info.image}`" :alt="info.year" class="w-75" data-toggle="modal" :data-target="`.year-${info.year}`" />
+        <img :src="`/assets${info.image}`" :alt="info.year" class="w-100" data-toggle="modal" :data-target="`.year-${info.year}`" />
       </div>
     </div>
     <div class="row">
@@ -119,6 +119,9 @@
 }
 .faq p {
   margin-bottom: 0rem;
+}
+.modal-dialog {
+  max-width: 600px;
 }
 </style>
 

@@ -56,11 +56,11 @@ export default [
           title: '學生目錄',
         },
         {
-          link: file + '2024 SPFS- 2022.2023_F.pdf',
+          link: file + 'SPFS MLI All In One 2026 Version 11.20.2026 B.pdf',
           title: '實際表現表單',
         },
         {
-          link: file + '2024/2024BPPEAnnualReport.pdf',
+          link: file + '2025 BPPE Annual Report.pdf',
           title: 'BPPE年度報告',
         },
         {
