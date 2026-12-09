@@ -56,11 +56,11 @@ export default [
           title: 'Каталог Студента',
         },
         {
-          link: file + '2024 SPFS- 2022.2023_F.pdf',
+          link: file + 'SPFS MLI All In One 2026 Version 11.20.2026 B.pdf',
           title: 'Отчет об эффективности',
         },
         {
-          link: file + '2024/2024BPPEAnnualReport.pdf',
+          link: file + '2025 BPPE Annual Report.pdf',
           title: 'Годовой отчет BPPE',
         },
         {
