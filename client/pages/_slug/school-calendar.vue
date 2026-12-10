@@ -49,18 +49,6 @@
 
     <brochure />
 
-    <div class="modal fade year-2026" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel" aria-hidden="true">
-      <div class="modal-dialog">
-        <div class="modal-content">
-          <div class="modal-header">
-            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-              <span aria-hidden="true">&times;</span>
-            </button>
-          </div>
-          <img :src="`/assets${details.calendar[0].image}`" :alt="2026" />
-        </div>
-      </div>
-    </div>
     <div class="modal fade year-2027" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel" aria-hidden="true">
       <div class="modal-dialog">
         <div class="modal-content">
@@ -69,7 +57,19 @@
               <span aria-hidden="true">&times;</span>
             </button>
           </div>
-          <img :src="`/assets${details.calendar[1].image}`" :alt="2027" />
+          <img :src="`/assets${details.calendar[0].image}`" :alt="2027" />
+        </div>
+      </div>
+    </div>
+    <div class="modal fade year-2028" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <img :src="`/assets${details.calendar[1].image}`" :alt="2028" />
         </div>
       </div>
     </div>
@@ -118,5 +118,8 @@
 }
 .faq p {
   margin-bottom: 0rem;
+}
+.modal-dialog {
+  max-width: 600px;
 }
 </style>
