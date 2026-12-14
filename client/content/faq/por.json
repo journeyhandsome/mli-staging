@@ -1,82 +1,128 @@
 {
-    "pageTitle": "Perguntas e Respostas | Mentor Language Institute",
-    "pageDescription": "Após ser aceito pela MLI, e pagar o valor de U$ 600 pelas (taxas de inscrição, U$350- Taxa SEVIS e Fedex)e nós recebermos os seus documentos (cópia do seu passaporte, cópia do seu diploma do ensino médio ou curso superior, tradução e cópia do seu extrato bancário.",
-    "title": "Perguntas e Respostas",
+    "pageTitle": "Perguntas Frequentes | Mentor Language Institute",
+    "pageDescription": "Perguntas frequentes sobre admissões, custos, programas, aulas de inglês, status de estudante e serviços aos alunos da Mentor Language Institute.",
+    "title": "Perguntas Frequentes",
     "types": [
       {
-        "title": "Processo de Aplicação",
+        "title": "Admissão",
         "lists": [
           {
-            "question": "Q1 O que é um I-20?",
+            "question": "Q1. Quais documentos preciso para obter o I-20 e quanto tempo leva para recebê-lo?",
             "answer": [
-              "O I-20 é um formulário emitido pelo Programa de Visitantes da Escola e Intercâmbio (SEVP) para estudantes que foram aceitos em uma escola certificada; o que indica que o objetivo principal do estudante é de vir para os Estados Unidos e estudar."
+              "Envie a inscrição online e pague a taxa de processamento não reembolsável de US$ 150.<br />Preencha o formulário online de solicitação do I-20 que enviaremos a você e faça o upload de:<br />• Uma cópia do seu passaporte (página com foto)<br />• Um extrato bancário em seu nome ou no nome do seu patrocinador, emitido nos últimos 3 meses antes da data da sua inscrição<br />Assim que confirmarmos sua inscrição, o pagamento inicial e os documentos, enviaremos por e-mail o seu Formulário I-20, a Carta de Aceitação e, se solicitado, o recibo da taxa SEVIS I-901.<br /><br />Seu I-20 é enviado por e-mail. Se preferir recebê-lo pela FedEx, há uma taxa opcional de US$ 120. Inscreva-se pelo menos 2 meses antes da data de início desejada. Alunos de transferência têm requisitos diferentes; veja \"<a href='https://mliesl.edu/how-to-apply/student-visa-f1/transfer-students/' target='_blank'>Como faço para me transferir para a MLI como aluno F-1?</a>\"."
             ]
           },
           {
-            "question": "Q2 Quanto tempo levará para obter meu I-20?",
+            "question": "Q2. Como solicito um visto de estudante F-1 para estudar na MLI?",
             "answer": [
-              "Para emitir seu I-20 e outros documentos de admissão necessários, você precisa preencher a inscrição online e pagar a taxa de processamento (ou seja, taxa de registro) de $ 150.  <br />Precisamos receber o seguinte:  <br />1. Formulário de inscrição on-line  <br />2. Cópia do seu passaporte (página da foto)  <br />3. Cópia do seu extrato bancário recente (nos últimos 3 meses); saldo mínimo de $ 18.000 exigido.  <br />Se você quiser receber seu pacote I-20 digitalmente, levará de 2 a 3 dias.  <br />Se você deseja receber seu pacote I-20 pela FedEx (documentos originais),levará cerca de 2 semanas."
+              "Inscreva-se na MLI e obtenha o seu Formulário I-20. Em seguida, pague a taxa SEVIS I-901, preencha o DS-160 e siga as instruções da embaixada ou do consulado dos EUA para a solicitação do visto e a entrevista."
             ]
           },
           {
-            "question": "Q3 O que é o I-901?",
+            "question": "Q3. Quando posso começar as aulas na MLI?",
             "answer": [
-              "Antes de solicitar o visto de estudante ou de entrar nos Estados Unidos com um novo I-20, a imigração dos EUA exige que você pague US $350 pela taxa do Sistema de Informação para Estudantes e Intercâmbio de I-901 (SEVIS). Você deve apresentar um I-901 ao solicitar um visto de estudante na Embaixada ou Consulado dos EUA."
+              "Consulte o <a href='https://mliesl.edu/school-calendar/' target='_blank'>Calendário Escolar da MLI</a> para ver as próximas datas de início. A equipe de Admissões pode confirmar quais datas estão disponíveis para o seu programa, campus e categoria de matrícula. Os programas F-1 têm datas de início pré-definidas. O Vacation ESL geralmente começa na segunda-feira, ou na terça-feira se a segunda for feriado escolar."
             ]
           },
           {
-            "question": "Q4 O que é I-94?",
+            "question": "Q4. Como faço para me inscrever na MLI?",
             "answer": [
-              "O I-94 (Cartão de Registro de Partida e Chegada) é usado pela Alfândega e Proteção da Fronteira dos EUA para acompanhar a chegada e partida de/para os Estados Unidos de pessoas que não são cidadãos dos Estados Unidos ou residentes permanentes legais. Quando você entra nos EUA, os agentes de imigração inserem a data de sua entrada e sua classificação. Você pode obter suas informações do seu I-94 no link abaixo.",
-              null,
-              "<a href='https://i94.cbp.dhs.gov/I94/#/home' target='_blank'>https://i94.cbp.dhs.gov/I94/#/home</a>"
+              "Escolha um programa, um campus e uma data de início e preencha nossa <a href='https://mliesl.edu/admission/' target='_blank'>inscrição online</a>. A equipe de Admissões informará quais documentos e taxas se aplicam à sua matrícula."
             ]
           },
           {
-            "question": "Q5 Posso estudar mesmo que meu visto de estudante tenha expirado?",
+            "question": "Q5. Como faço para me transferir para a MLI como aluno F-1?",
             "answer": [
-              "Sim, desde que continue estudando nos EUA e mantenha o status I-20 (SEVIS) ativo, você poderá transferir e estudar no MLI."
+              "Inscreva-se na MLI e entre em contato com a equipe de Admissões informando seu I-20 atual e a data de início pretendida. Se você estiver apto para a transferência, sua escola atual e a MLI vão coordenar a data de liberação do SEVIS. Peça à equipe de Admissões o formulário de transferência e os prazos do seu campus."
             ]
           },
           {
-            "question": "Q6 Posso solicitar um visto de estudante se meu extrato bancário mostrar menos de US $ 18.000?",
+            "question": "Q6. Posso visitar a MLI ou fazer uma aula experimental gratuita?",
             "answer": [
-              "Sim você pode. Por favor, encontre os requisitos do extrato bancário abaixo. <br />Programa ESL, Conversation, IELTS™, Business+TOEIC, Duolingo : $9.000 (por até 24 semanas de estudo) <br />Programa ESL, Conversation, IELTS™, Business+TOEIC, Duolingo : $18.000 (por até 48 semanas de estudo) <br />Programa TOEFL®: $ 13.500 (por até 36 semanas de estudo) <br />*O extrato bancário deve ser atual com no máximo 3 meses de emissão."
+              "Sim. Use a opção Free Trial no nosso site para solicitar uma aula, ou entre em contato com a equipe de Admissões para agendar uma visita ao campus. Confirmaremos com você o campus, a data e o horário."
             ]
           },
           {
-            "question": "Q7 Posso solicitar um visto de estudante se estiver morando em outro país?",
+            "question": "Q7. Qual é a idade mínima para me matricular na MLI?",
             "answer": [
-              "Sim. Mas, para aumentar sua chance de obter um visto de estudante, você deveria solicitar dentro seu país de origem."
+              "Os candidatos devem ter pelo menos 18 anos para se matricular nos programas regulares de inglês da MLI."
             ]
           },
           {
-            "question": "Q8 Posso ir para os EUA algumas semanas antes do primeiro dia de aula?",
+            "question": "Q8. O que é o I-20?",
             "answer": [
-              "Sim, com um visto F1 válido, você pode entrar no país no máximo 30 dias antes da data de início."
+              "O formulário I-20 é emitido pela escola e pelo Programa de Estudantes e Visitantes de Intercâmbio (SEVP) para alunos aceitos em uma escola certificada; ele indica que o principal objetivo do aluno ao vir para os Estados Unidos é estudar."
+            ]
+          },
+          {
+            "question": "Q9. O que é o I-901?",
+            "answer": [
+              "Antes de solicitar o visto de estudante ou de entrar nos Estados Unidos com um novo I-20, a imigração dos EUA exige o pagamento de US$ 350 referente à taxa I-901 do Sistema de Informações de Estudantes e Visitantes de Intercâmbio (SEVIS). Você deve apresentar o I-901 (recibo da taxa SEVIS) ao solicitar o visto de estudante na embaixada dos EUA."
+            ]
+          },
+          {
+            "question": "Q10. O que é o I-94?",
+            "answer": [
+              "O I-94 (Registro de Chegada e Saída) é usado pela Agência de Alfândega e Proteção de Fronteiras dos EUA para controlar a chegada e a saída dos Estados Unidos de pessoas que não são cidadãs americanas nem residentes permanentes legais. Quando você entra nos EUA, os agentes da alfândega registram a data da sua entrada e a sua classificação. Você pode consultar as informações do seu I-94 em <a href='https://i94.cbp.dhs.gov/home' target='_blank'>https://i94.cbp.dhs.gov/home</a>."
+            ]
+          },
+          {
+            "question": "Q11. Posso estudar mesmo se meu visto de estudante estiver vencido?",
+            "answer": [
+              "Sim. Desde que você continue estudando nos EUA e mantenha ativo o seu status I-20 (SEVIS), poderá se transferir e estudar na MLI."
+            ]
+          },
+          {
+            "question": "Q12. Posso solicitar o visto de estudante se meu extrato bancário mostrar menos de US$ 18.000?",
+            "answer": [
+              "Sim, pode. Confira abaixo os requisitos do extrato bancário. Programas ESL, Conversation, IELTS™, Business+TOEIC e Duolingo: US$ 9.000 (para período de estudo de até 24 semanas). Programas ESL, Conversation, IELTS™, Business+TOEIC e Duolingo: US$ 18.000 (para período de estudo de até 48 semanas). Programa TOEFL®: US$ 13.500 (para período de estudo de até 36 semanas). *O extrato bancário deve ter sido emitido nos últimos 3 meses."
+            ]
+          },
+          {
+            "question": "Q13. Posso solicitar o visto de estudante se estiver morando em outro país?",
+            "answer": [
+              "Sim. Mas, para aumentar suas chances de conseguir o visto de estudante, recomendamos solicitá-lo no seu país de origem."
+            ]
+          },
+          {
+            "question": "Q14. Posso chegar aos EUA algumas semanas antes do primeiro dia de aula?",
+            "answer": [
+              "Sim. Com um visto F-1 válido, você pode entrar no país no máximo 30 dias antes da sua data de início."
             ]
           }
         ]
       },
       {
-        "title": "Finanças",
+        "title": "Financeiro",
         "lists": [
           {
-            "question": "Q1 Posso pagar mensalmente?",
+            "question": "Q1. Quanto custa estudar na MLI?",
             "answer": [
-              "Sim, você pode pagar mensalmente se for um estudante de curta duração (com visto não F-1, como ESTA ou visto de turista). No entanto, se você solicitar um visto de estudante, deverá se inscrever por um período mínimo de 12 semanas, caso contrário, o seu I-20 será de apenas 4 semanas. Depois de vir para os EUA e caso queira estender, você pode estender mensalmente, se assim quiser. No entanto, observe que o sistema de ensino do MLI oferece taxas mais baixas se você se inscrever por mais de 12 semanas. Por favor, aproveite este sistema de descontos."
+              "O valor do curso depende do programa, do horário e do número de semanas. Peça à equipe de Admissões um orçamento detalhado com as datas e o campus de sua preferência. Avise-nos se quiser incluir hospedagem. Use nossa <a href='https://mliesl.edu/price-auto/' target='_blank'>Calculadora de Preços</a> para obter uma estimativa."
             ]
           },
           {
-            "question": "Q2 Posso pagar em prestações mensais sem aumentar o preço para o próximo ano?",
+            "question": "Q2. Quando devo pagar o curso? Posso pagar em parcelas mensais?",
             "answer": [
-              "Sim, você pode pagar mensalmente sem aumentar o preço. Por favor, pergunte aos nossos orientadores para mais detalhes."
+              "Sua fatura mostra a data de vencimento e as formas de pagamento disponíveis. Você pode pagar em parcelas mensais (pagamento no final de cada módulo ou a cada 4 semanas). Antes de se matricular, consulte a equipe de Admissões sobre as opções de parcelamento para o seu tipo de matrícula."
             ]
           },
           {
-            "question": "Q3 Posso obter uma bolsa de estudos?",
+            "question": "Q3. O que acontece se eu cancelar, desistir ou precisar adiar minha data de início?",
             "answer": [
-              "Não, nós não oferecemos bolsas de estudo, mas somos muito acessíveis. Nossos programas da tarde e da noite são mais baratos que os programas da manhã."
+              "Entre em contato com a equipe de Admissões assim que seus planos mudarem. Seu contrato de matrícula explica as condições de cancelamento e reembolso. A equipe de Admissões pode confirmar o valor, se houver, e se é possível mudar para uma data de início posterior."
+            ]
+          },
+          {
+            "question": "Q4. Posso pagar mensalmente?",
+            "answer": [
+              "Sim, você pode configurar um plano de parcelamento e pagar a cada 4 semanas.<br />Você também pode se matricular por um período mais longo para aproveitar nossos preços com desconto de longo prazo e continuar pagando a cada 4 semanas."
+            ]
+          },
+          {
+            "question": "Q5. Posso conseguir uma bolsa de estudos?",
+            "answer": [
+              "Não, não oferecemos bolsas de estudos, mas nossos preços são muito acessíveis. Nossos programas da tarde e da noite são mais baratos que os da manhã."
             ]
           }
         ]
@@ -85,236 +131,276 @@
         "title": "Programas",
         "lists": [
           {
-            "question": "Q1 É possível alterar o programa dentro da escola, se eu desejar?",
+            "question": "Q1. Quais programas de inglês a MLI oferece?",
             "answer": [
-              "Sim, com a orientação de um professor, você pode alterar seu programa no ínicio de cada módulo."
+              "Oferecemos General ESL e Conversation, além de preparação para exames e outras opções. Conte-nos seu nível atual, seus objetivos e o campus de sua preferência para que possamos ajudar você a escolher."
             ]
           },
           {
-            "question": "Q2 Quanto tempo levará para obter minha pontuação desejada no TOEFL®︎/IELTS™️?",
+            "question": "Q2. Em quais dias e horários são as aulas?",
             "answer": [
-              "Normalmente, leva cerca de 9 meses para obter uma pontuação de 90 no TOEFL®︎/ 7 no IELTS™️."
+              "O ESL da manhã normalmente acontece de segunda a quinta, das 9h00 às 13h15. O Conversation da tarde normalmente acontece de segunda a quinta, das 13h45 às 18h00. Quando oferecido, o Conversation da noite acontece às segundas e quartas, das 18h30 às 22h45. Confirme seu horário e a carga horária semanal com a equipe de Admissões."
             ]
           },
           {
-            "question": "Q3 Posso fazer um programa de intercâmbio?",
+            "question": "Q3. Iniciantes podem se matricular? Como vocês definem meu nível?",
             "answer": [
-              "Não, nós não temos um programa de intercâmbio no qual você pode deduzir o seu ano acadêmico. No entanto, você pode vir e ter aulas de inglês conosco e morar em uma casa de família ou dormitórios. Além disso, você pode participar de atividades após a escola, adquirindo uma experiência semelhante à que você tem em programas de acadêmicos."
+              "Sim. O General ESL inclui um nível iniciante. Usamos um teste de nivelamento para colocar você em uma turma adequada ao seu nível atual de inglês."
             ]
           },
           {
-            "question": "Q4 Eu recebo um certificado?",
+            "question": "Q4. A MLI oferece preparação para TOEFL, IELTS ou TOEIC?",
             "answer": [
-              "Sim. Depois de terminar o curso no MLI, você receberá um certificado de conclusão ou participação."
+              "A MLI oferece preparação para TOEFL e IELTS e um programa Business plus TOEIC. Consulte a equipe de Admissões sobre quais cursos estão disponíveis no seu campus e qual nível de inglês é necessário para participar."
             ]
           },
           {
-            "question": "Q5 Depois de terminar meus estudos no MLI, posso me transferir para a faculdade nos EUA sem a pontuação no TOEFL ou IELTS?",
+            "question": "Q5. Depois de terminar meus estudos na MLI, posso me transferir para uma faculdade nos EUA sem nota do TOEFL® ou IELTS™?",
             "answer": [
-              "Sim, se você concluir nosso programa ESL de alto nível intermediário (High Intermediate), poderá transferir para faculdades ou universidades parceiras específicas. Confira o link abaixo para obter detalhes. <br /><a href='/por/going-to-college'>going-to-college</a>"
+              "Sim. A MLI tem acordos de pathway com faculdades e universidades parceiras selecionadas. Se você concluir nosso programa High Intermediate ESL, algumas instituições parceiras o aceitam como comprovação de proficiência em inglês. Cada instituição define seus demais requisitos de admissão. A MLI também oferece serviços de orientação para ajudar na sua transferência. <a href='https://mliesl.edu/going-to-college/' target='_blank'>Confira os detalhes sobre transferência para faculdade</a>."
             ]
           },
           {
-            "question": "Q6 Quantos alunos por classe em média?",
+            "question": "Q6. Posso fazer aulas online?",
             "answer": [
-              "Uma média de 10 alunos por classe."
+              "Os programas regulares em grupo da MLI são presenciais, em nossos campi de Los Angeles. Se você procura aulas particulares online, consulte a equipe de Admissões sobre a disponibilidade atual."
+            ]
+          },
+          {
+            "question": "Q7. Onde ficam os campi da MLI e como escolho entre eles?",
+            "answer": [
+              "A MLI tem dois campi em Los Angeles. <a href='https://mliesl.edu/westwood/' target='_blank'>Westwood</a> fica perto da UCLA, e <a href='https://mliesl.edu/hollywood/' target='_blank'>Hollywood</a> fica perto da estação de metrô Hollywood/Highland. Conte-nos o programa e o horário de sua preferência e ajudaremos você a comparar os campi."
+            ]
+          },
+          {
+            "question": "Q8. É possível mudar de programa dentro da escola, se eu quiser?",
+            "answer": [
+              "Sim. Com a orientação de um professor, você pode mudar de programa no início de cada data de início."
+            ]
+          },
+          {
+            "question": "Q9. Quanto tempo leva para atingir a nota que desejo no TOEFL®/IELTS™?",
+            "answer": [
+              "Normalmente, leva cerca de 9 meses para atingir 90 no TOEFL® / 7 no IELTS™, ou 12 meses para atingir 100 no TOEFL® / 7,5 no IELTS™."
+            ]
+          },
+          {
+            "question": "Q10. Posso fazer um programa de intercâmbio?",
+            "answer": [
+              "Não, não temos um programa de intercâmbio em que o tempo de estudo aqui seja aproveitado no seu ano letivo no seu país. No entanto, você pode vir fazer aulas de inglês conosco e morar em casa de família ou em residência estudantil. Além disso, pode participar de atividades extracurriculares, tendo uma experiência parecida com a de um programa de intercâmbio."
+            ]
+          },
+          {
+            "question": "Q11. Recebo um certificado?",
+            "answer": [
+              "Sim. Ao terminar seus estudos na MLI, você receberá um certificado de conclusão ou de participação."
+            ]
+          },
+          {
+            "question": "Q12. Qual é o tamanho médio das turmas?",
+            "answer": [
+              "O tamanho médio das turmas é de 10 alunos."
             ]
           }
         ]
       },
       {
-        "title": "Professores",
+        "title": "Aulas de inglês",
         "lists": [
           {
-            "question": "Q1 Os professores do MLI são nativos?",
+            "question": "Q1. Os professores da MLI são falantes nativos?",
             "answer": [
-              "Sim, nossos professores são falantes nativos da língua inglesa. Além disso, os professores do MLI são graduados e têm pelo menos 3 anos de experiência."
+              "Sim, nossos professores são falantes nativos de inglês. Além disso, os professores da MLI têm formação universitária e pelo menos 3 anos de experiência em ensino."
+            ]
+          },
+          {
+            "question": "Q2. Os livros didáticos estão incluídos no valor do curso?",
+            "answer": [
+              "Não. Os livros didáticos são cobrados separadamente. Os alunos podem comprá-los por conta própria ou na escola. Os livros custam entre US$ 90 e US$ 230 a cada 12 semanas, dependendo do programa. Consulte a equipe de Admissões sobre o material usado na sua turma e as opções de aluguel."
+            ]
+          },
+          {
+            "question": "Q3. Posso alugar os livros em vez de comprá-los?",
+            "answer": [
+              "Sim, você pode alugar seus livros por US$ 6 cada, por semana."
+            ]
+          },
+          {
+            "question": "Q4. Posso comprar os livros online antes de começar meu programa?",
+            "answer": [
+              "Sim, é possível encontrar alguns livros online, mas os livros originais da MLI são vendidos somente na MLI."
             ]
           }
         ]
       },
       {
-        "title": "Status de Estudante",
+        "title": "Status de estudante",
         "lists": [
           {
-            "question": "Q1 Se um estudante possui um ESTA ou visto de turista, quantas horas eles podem estudar por semana? Você oferece um curso para estudantes do ESTA ou visto de turista?",
+            "question": "Q1. Posso fazer um curso curto de inglês enquanto visito os EUA com ESTA ou visto de turista?",
             "answer": [
-              "Os estudantes com visto ESTA ou de turista não podem estudar mais de 18 horas por semana. A MLI oferece o programa (ESL)Inglês de férias, de segunda a quinta-feira por um total de 15,8 horas."
+              "Se você tem ESTA ou visto de turista (B1/B2), pode se matricular em nosso programa Vacation ESL de meio período (16 horas por semana). Entre em contato conosco para mais detalhes."
             ]
           },
           {
-            "question": "Q2 Posso tirar férias durante meus estudos na MLI?",
+            "question": "Q2. Posso mudar para o status de estudante F-1 estando nos Estados Unidos? A MLI pode ajudar?",
             "answer": [
-              "Sim, quando você estuda na MLI por mais de 24 semanas, você pode tirar férias de 4 ou 8 semanas."
+              "Dependendo do seu status atual, você pode ser elegível para solicitar ao USCIS uma mudança de status (Formulário I-539) dentro dos EUA. A MLI conta com um advogado especializado nessa área que pode ajudar você com a solicitação. Consulte a equipe de Admissões da MLI sobre o I-20 e os prazos. Se o seu status atual não permitir os estudos pretendidos, aguarde a aprovação do USCIS antes de começá-los."
             ]
           },
           {
-            "question": "Q3 Posso tirar férias mais curtas ou mais longas que 8 semanas?",
+            "question": "Q3. Por quanto tempo posso estudar na MLI e qual é o período mínimo de matrícula?",
             "answer": [
-              "Sim, você pode escolher férias de 4 ou 8 semanas."
+              "Você pode estudar na MLI por no máximo 3 anos. Algumas opções para alunos que não precisam de visto F-1 começam a partir de uma semana. A matrícula mínima para alunos F-1 e o tempo necessário para concluir um nível ou programa variam. Consulte a equipe de Admissões sobre o curso e as datas de sua preferência."
             ]
           },
           {
-            "question": "Q4 Posso encurtar o programa e me transferir para outra escola?",
+            "question": "Q4. Posso trabalhar nos Estados Unidos enquanto estudo com status F-1?",
             "answer": [
-              "Sim, você pode, mas se você diminuir o programa, deverá transferir dentro de 15 dias após o término do programa, desde que atenda aos requisitos de frequência e acadêmicos."
+              "Alunos com visto F-1 geralmente podem trabalhar no campus da própria escola por até 20 horas por semana durante o período letivo."
             ]
           },
           {
-            "question": "Q5 O que é o (período de carência) Grace period?",
+            "question": "Q5. Meu cônjuge ou meus filhos podem me acompanhar aos EUA com visto F-2?",
             "answer": [
-              "Períodos de carência (Grace Period) são períodos de tempo que os alunos recebem para cuidar de certos eventos, como transferência entre escolas, retorno ao país e alteração de status. Quantos dias de carência serão dados, depende do seu status e duração de seus estudos na MLI. Por favor, consulte o seu orientador para obter mais informações."
+              "Seu cônjuge e seus filhos solteiros menores de 21 anos podem solicitar o visto F-2. Consulte a equipe de Admissões da MLI sobre o Formulário I-20 individual para cada dependente e os documentos necessários. Dependentes F-2 não pagam uma taxa SEVIS I-901 separada."
             ]
           },
           {
-            "question": "Q6 Posso estender meu visto F-1 nos EUA?",
+            "question": "Q6. Posso fazer aulas de inglês na MLI se já tenho status F-2?",
             "answer": [
-              "Não, você só pode renovar seu visto F-1 fora dos EUA. É possível renovar um visto F-1 em um país que não seja o seu país de origem. No entanto, o Departamento de Estado dos EUA recomenda que você renove seu visto na Embaixada ou Consulado dos EUA em seu país."
+              "Dependentes F-2 geralmente podem se matricular em cursos com carga horária inferior à de tempo integral em uma escola autorizada. Informe à equipe de Admissões da MLI seu status e o curso de sua preferência para que possamos confirmar as opções de meio período disponíveis e a carga horária semanal."
             ]
           },
           {
-            "question": "Q7 O MLI pode me ajudar a processar uma MUDANÇA DE STATUS / EXTENSÃO DE STATUS? (I-539)",
+            "question": "Q7. Posso tirar férias durante meus estudos na MLI?",
             "answer": [
-              "Sim, a MLI tem um advogado especializado neste campo que pode ajudá-lo a solicitar uma mudança de status."
+              "Sim. Após concluir suas primeiras 24 semanas na MLI e cumprir os requisitos (requisitos de notas e de frequência mínima), você deve se matricular na sessão seguinte."
             ]
           },
           {
-            "question": "Q8 Quanto tempo posso estudar na sua escola?",
+            "question": "Q8. Posso tirar férias mais curtas ou mais longas que 8 semanas?",
             "answer": [
-              "Você pode estudar na MLI por no máximo 3 anos."
+              "Sim, você pode escolher férias de 4 ou de 8 semanas."
             ]
           },
           {
-            "question": "Q9 Por quanto tempo posso ficar nos Estados Unidos depois de terminar meu curso?",
+            "question": "Q9. Posso encurtar o programa e me transferir para outra escola?",
             "answer": [
-              "Desde que você conclua seu programa com boa reputação acadêmica e de frequência, você terá no máximo 60 dias para deixar os EUA após concluir seus estudos."
+              "Sim, pode. Mas, se encurtar o programa, você deve se transferir em até 15 dias após o término do programa, desde que cumpra os requisitos de frequência e acadêmicos."
             ]
           },
           {
-            "question": "Q10 Posso obter um número social?",
+            "question": "Q10. O que é o período de graça (grace period)?",
             "answer": [
-              "Infelizmente não. No entanto, se você obtiver um OPT, poderá obter um Seguro Social."
+              "O período de graça é o tempo que um aluno F-1 pode permanecer nos EUA após o término do programa, para se preparar para partir ou manter o status legal (por exemplo, transferindo-se para outra escola ou solicitando mudança de status).<br />• Programa concluído: 60 dias<br />• Desistência com aprovação do DSO da MLI: 15 dias<br />• Status não mantido (por ex., baixa frequência): sem período de graça; você deve sair imediatamente<br />Você não pode assistir às aulas durante o período de graça. Converse com nosso DSO antes do término do seu programa."
             ]
           },
           {
-            "question": "Q11 Posso trabalhar com meu visto de estudante?",
+            "question": "Q11. Posso prorrogar meu visto F-1 nos EUA?",
             "answer": [
-              "Infelizmente não. Se você possui um visto F-1, não pode trabalhar fora do campus, a menos que tenha autorização do Departamento de Segurança Interna dos EUA (USDHS). Os alunos com visto de estudante podem trabalhar na escola por no máximo 20 horas por semana."
+              "Não, você só pode renovar o visto F-1 fora dos EUA. É possível renová-lo em um país diferente do seu país de origem. No entanto, o Departamento de Estado dos EUA recomenda que a renovação seja feita na embaixada ou no consulado dos EUA no seu país. Observe que você pode permanecer nos EUA e continuar estudando mantendo seu status, desde que tenha um I-20 válido e esteja matriculado em um programa de tempo integral, mesmo que seu visto tenha vencido."
             ]
           },
           {
-            "question": "Q12 Posso receber meu green card no final do curso?",
+            "question": "Q12. Quanto tempo posso ficar nos Estados Unidos depois de terminar o curso?",
             "answer": [
-              "Infelizmente não. Verifique os requisitos de qualificação para se tornar um residente permanente:",
-              "<a href='https://www.usa.gov/green-cards' target='_blank'>https://www.usa.gov/green-cards</a>"
+              "Se você concluir o programa com bom desempenho acadêmico e boa frequência, terá no máximo 60 dias para sair dos EUA após a conclusão do programa."
+            ]
+          },
+          {
+            "question": "Q13. Posso obter um Social Security Number (SSN)?",
+            "answer": [
+              "Infelizmente, não. No entanto, se você obtiver um OPT, poderá obter um Social Security Number."
+            ]
+          },
+          {
+            "question": "Q14. Posso conseguir o green card ao final do curso?",
+            "answer": [
+              "Infelizmente, não. Confira os <a href='https://www.usa.gov/green-card-permanent-resident-immigrant-visa' target='_blank'>requisitos para se tornar residente permanente</a>."
             ]
           }
         ]
       },
       {
-        "title": "Livros",
+        "title": "Serviços ao aluno",
         "lists": [
           {
-            "question": "Q1 Posso alugar os livros em vez de comprá-los?",
+            "question": "Q1. A MLI pode me ajudar a encontrar uma residência estudantil ou casa de família?",
             "answer": [
-              "Sim, você pode alugar seus livros por US $ 6 cada por semana."
+              "Sim. Nossa parceira de hospedagem, a U.S. Support Services Inc., providencia residências estudantis e casas de família perto de cada campus. Informe seu campus, as datas e suas preferências de quarto para verificarmos a disponibilidade e os preços. <a href='https://usssinc.net/' target='_blank'>Mais detalhes no site da U.S. Support Services</a>."
             ]
           },
           {
-            "question": "Q2 Posso comprar os livros on-line antes de iniciar meu programa?",
+            "question": "Q2. Vocês podem providenciar o traslado do Aeroporto Internacional de Los Angeles (LAX)?",
             "answer": [
-              "Sim, é possível encontrar alguns livros on-line, mas os livros originais da MLI são vendidos apenas na MLI."
+              "Nossa parceira de hospedagem, a U.S. Support Services Inc., pode providenciar o traslado do LAX. Antes de reservar, consulte a disponibilidade, as tarifas e os dados do voo que você precisa informar."
             ]
           },
           {
-            "question": "Q3 Os valores do curso também incluí livros?",
+            "question": "Q3. Que tipos de atividades ou eventos vocês oferecem?",
             "answer": [
-              "O valor do curso NÃO inclui livros didáticos. Os alunos podem comprar os livros por conta própria ou na escola. Os livros custam entre US $ 90 e US $ 230,00 por 12 semanas, dependendo do programa."
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Serviços estudantis",
-        "lists": [
-          {
-            "question": "Q1 O MLI fornece acomodação?",
-            "answer": [
-              "Sim, a MLI tem uma empresa parceira, a U.S. Support Services Inc., que fornece dormitórios e acomodações em casas de família perto de cada campus. Por favor, encontre mais detalhes em seu site. link: <br /><a href='https://usssinc.net' target='_blank'>https://usssinc.net</a>"
+              "A MLI oferece atividades acadêmicas e atividades extracurriculares de lazer, que variam a cada mês. As atividades acadêmicas incluem visitas a universidades, ajuda com a lição de casa, passeios a museus e mais. As atividades extracurriculares incluem trilhas, Disneyland, Universal Studios etc. Consulte o calendário de atividades ou escreva para info@mliesl.edu para saber sobre os próximos eventos, inscrições e eventuais custos."
             ]
           },
           {
-            "question": "Q2 Vocês oferecem seguro de saúde para estudantes internacionais?",
+            "question": "Q4. Vocês oferecem seguro-saúde?",
             "answer": [
-              "Sim, nosso parceiro oferece seguro de saúde para estudantes da MLI. Visite o link: <a href='https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php' target='_blank'>https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php</a>",
-              "É altamente recomendável que todos os nossos alunos fiquem assegurados, porque os custos com saúde nos EUA são elevados. "
+              "Sim, nossa parceira oferece seguro-saúde para os alunos da MLI. Acesse o <a href='https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php' target='_blank'>International Student Insurance</a>. Recomendamos fortemente que todos os nossos alunos tenham seguro, pois os custos de saúde nos EUA são muito altos."
             ]
           },
           {
-            "question": "Q3 É possível obter uma carteira de motorista com um visto de estudante?",
+            "question": "Q5. É possível tirar carteira de motorista com visto de estudante?",
             "answer": [
-              "Sim, é possível obter uma carteira de motorista válida com seu visto F-1, desde que você passe no teste escrito e de direção no DMV:",
-              "<a href='https://www.dmv.ca.gov/portal/dmv/detail/dl/dl_info#two500' target='_blank'>https://www.dmv.ca.gov/portal/dmv/detail/dl/dl_info#two500</a>"
+              "Sim, é possível obter uma carteira de motorista válida com o seu visto F-1, desde que você seja aprovado na prova teórica e na prova prática de direção do DMV: <a href='https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/' target='_blank'>Informações sobre carteira de motorista da DMV da Califórnia</a>."
             ]
           },
           {
-            "question": "Q4 Você pode me ajudar a me transferir para a faculdade?",
+            "question": "Q6. Há estacionamento no campus para alunos?",
             "answer": [
-              "Sim, a MLI fornece serviços de aconselhamento para ajudá-lo a se transferir para a faculdade. Confira o link abaixo para obter detalhes. <br /><a href='/por/going-to-college'>going-to-college</a>"
+              "Sim. Campus Westwood: US$ 10,70 por 4,5 horas com validação da escola. Campus Hollywood: US$ 6,00 por 5 horas com validação da escola."
             ]
           },
           {
-            "question": "Q5 Você tem vagas de estacionamento no campus para estudantes??",
+            "question": "Q7. Como consigo desconto de estudante no cartão TAP (ônibus, metrô)?",
             "answer": [
-              "Sim, <br />Campus de Westwood: US$ 8,40 por 4,5 horas com validação escolar. <br />Campus de Hollywood: US$ 6,00 por 4,5 horas com validação escolar."
+              "Para receber 50% de desconto de estudante no seu cartão TAP, siga as instruções da <a href='https://www.taptogo.net/Reduced_Fare#college' target='_blank'>página de tarifas reduzidas da TAP</a>."
             ]
           },
           {
-            "question": "Q6 Como posso obter o TAP Card (Bilhete Único) para estudante?",
+            "question": "Q8. Posso ter banheiro privativo na casa de família?",
             "answer": [
-              "Para receber o Tap card de estudante com 50% de desconto, siga as instruções do site: <a href='https://www.taptogo.net/Reduced_Fare#college.'> https://www.taptogo.net/Reduced_Fare#college. </a>"
+              "É muito difícil conseguir banheiro privativo em casa de família. No entanto, algumas famílias anfitriãs oferecem banheiro privativo. Faça uma solicitação especial ao pedir a casa de família. Observação: nossas residências estudantis têm opções com banheiro privativo."
             ]
           },
           {
-            "question": "Q7 Que tipo de atividades ou eventos você oferece?",
+            "question": "Q9. Posso ficar em uma casa de família vegetariana?",
             "answer": [
-              "A MLI oferece atividades extracurriculares acadêmicas e divertidas. As atividades acadêmicas incluem visitas a faculdades, ajuda com a lição de casa, visitas a museus e muito mais. As atividades extracurriculares incluem caminhadas, Disneyland, Universal Studios, etc. <br />Para obter uma lista de atividades mensais, entre em contato com info@mliesl.edu."
+              "Sim, temos famílias anfitriãs que podem preparar refeições vegetarianas. Faça uma solicitação especial ao pedir a casa de família."
             ]
           },
           {
-            "question": "Q8 Posso ter um banheiro privativo em casa de família?",
+            "question": "Q10. Qual é a distância da casa de família até a escola?",
             "answer": [
-              "É muito difícil conseguir um banheiro privativo estando em uma casa de família. No entanto, temos algumas famílias que oferecem banheiro privativo. Por favor, faça um pedido especial quando você solicitar uma homestay. Observe também que nossos dormitórios possuem opções de banheiro privativo."
+              "Aproximadamente 30 a 60 minutos de transporte público."
             ]
           },
           {
-            "question": "Q9 Eu consigo morar em uma casa de família que prepare refeições vegetarianas?",
+            "question": "Q11. Qual é a distância das residências estudantis até a escola?",
             "answer": [
-              "Sim, temos famílias em Westwood e Hollywood que podem preparar refeições vegetarianas. Por favor, faça um pedido especial quando você solicitar uma homestay."
+              "Aproximadamente 10 a 30 minutos a pé ou de transporte público."
             ]
           },
           {
-            "question": "Q10 Qual a distância entre a casa de família e a escola?",
+            "question": "Q12. Quantos banheiros há nas residências? Há banheiro privativo disponível?",
             "answer": [
-              "Aproximadamente 30 - 60 minutos de transporte público."
+              "O número de banheiros depende da residência. É possível ter banheiro privativo se você tiver quarto individual, mas isso depende da disponibilidade da residência e não é garantido. Faça uma solicitação especial ao pedir a residência."
             ]
           },
           {
-            "question": "Q11 Qual a distância entre os dormitórios e a escola?",
+            "question": "Q13. Posso reservar uma residência específica?",
             "answer": [
-              "Aproximadamente 10 - 30 minutos caminhando ou de transporte público."
-            ]
-          },
-          {
-            "question": "Q12 Quantos banheiros existem nos dormitórios? Existem banheiros privados?",
-            "answer": [
-              "O número de banheiros depende do dormitório. Existe a possibilidade de obter um banheiro privativo se estiver em um quarto privado, mas isso depende da disponibilidade do dormitório. Não é garantido. Por favor, faça um pedido especial quando solicitar o dormitório"
-            ]
-          },
-          {
-            "question": "Q13 Posso reservar um dormitório específico?",
-            "answer": [
-              "Fazemos o nosso melhor para colocar os alunos em seus dormitórios preferidos. Observe que NÃO garantimos que você terá sua primeira escolha. Os alunos são colocados em um dormitório perto de seu campus. <br/> *Duas semanas antes da sua  chegada, você receberá uma confirmação final com a localização do seu dormitório confirmado. <br/> Westwood Campus: Brockton Dorm / Centruy Dorm / Bundy Dorm / Mayfield Dorm <br/>Hollywood Campus: Poinsettia Dorm / North Hollywood Dorm"
+              "Fazemos o possível para colocar os alunos na residência de sua preferência. Observe que NÃO garantimos sua primeira opção. Os alunos são alocados em uma residência perto do seu campus. *Duas semanas antes da sua chegada, você receberá uma confirmação final com o local da sua residência. Campus Westwood: Brockton Dorm / Century Dorm / Bundy Dorm / Mayfield Dorm. Campus Hollywood: Poinsettia Dorm / North Hollywood Dorm"
             ]
           }
         ]

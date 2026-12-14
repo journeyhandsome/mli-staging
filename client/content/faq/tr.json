@@ -1,325 +1,409 @@
 {
-    "pageTitle": "Sıkça Sorulan Sorular | Mentor Language Institute",
-    "pageDescription": "Sertifikalı bir okula kabul edilen öğrencilere Okul ve Değişim Ziyaretçi Programı (SEVP) tarafından I-20 formu düzenlenir; öğrencinin Amerika Birleşik Devletleri'ne gelmek için birincil amacının eğitim almak olduğunu gösterir.",
-    "title": "Sıkça Sorulan Sorular",
-    "types": [
-      {
-        "title": "Başvuru süreci",
-        "lists": [
-          {
-            "question": "Q1. I-20 nedir?",
-            "answer": [
-              "Sertifikalı bir okula kabul edilen öğrencilere Okul ve Değişim Ziyaretçi Programı (SEVP) tarafından I-20 formu düzenlenir; öğrencinin Amerika Birleşik Devletleri'ne gelmek için birincil amacının eğitim almak olduğunu gösterir."
-            ]
-          },
-          {
-            "question": "Q2. I-20'mi almam ne kadar sürer?",
-            "answer": [
-              "Öncelikle, I20'nizi ve diğer gerekli giriş belgelerinizi sizin adınıza düzenlemek için, İşlem ücretini (Kayıt Ücreti): 150 $'ı çevrimiçi başvuru yoluyla göndermeniz ve yapmanız gerekir. <br>almamız gerekiyor,<br>1. Online Başvuru Formu <br>2. Pasaportunuzun fotokopisi (Fotoğraf Sayfası) <br>3. 3 ay içinde düzenlenen ve 18.000$ üzerinde olması gereken banka ekstrenizin fotokopisi.<br> I20'nizi ve diğer giriş belgelerinizi vermeniz yaklaşık birkaç gün (2-3 gün) sürecektir. <br>I20 paketinizi dijital olarak almak isterseniz, yalnızca birkaç gün sürecektir. <br>FedEx (Orijinal belgeler) ile teslim almak istiyorsanız, teslim edilmesi bir hafta daha (toplam yaklaşık 2 hafta) alacaktır."
-            ]
-          },
-          {
-            "question": "Q3. I-901 nedir?",
-            "answer": [
-              "I-901 nedir? Öğrenci vizesine başvurmadan veya yeni bir I-20 ile Amerika Birleşik Devletleri'ne girmeden önce, ABD göçmenliğinden I-901 Öğrenci ve Değişim Ziyaretçisi Bilgi Sistemi (SEVIS) ücreti için 350 $ ödemeniz gerekmektedir. ABD Büyükelçiliği veya Konsolosluğuna öğrenci vizesine başvururken I-901'i göstermelisiniz."
-            ]
-          },
-          {
-            "question": "Q4. I-94 nedir?",
-            "answer": [
-              "I-94 (Geliş-Gidiş Kayıt Kartı) ABD Gümrük İdaresi tarafından Amerikan vatandaşı veya daimi ikametgahı olmayanların ABD'ye geliş ve gidişini izlemek için kullanılır. Bir kişi ABD'ye girdiğinde, Birleşik Devletler gelenekleri bilgisayar sistemine giriş tarihini ve vize türünü girer. Bu bilgiyi aşağıdaki web sitesini kullanarak elde edebilirsiniz.",
-              null,
-              "<a href='https://i94.cbp.dhs.gov/I94/#/home' target='_blank'>https://i94.cbp.dhs.gov/I94/#/home</a>"
-            ]
-          },
-          {
-            "question": "Q5. Öğrenci vizemin süresi dolmuş olsa bile okumaya devam edebilir miyim?",
-            "answer": [
-              "Evet, ABD'de okumaya devam ettiğiniz ve I-20 (SEVIS) etkin durumunuzu koruduğunuz sürece, MLI'da transfer ve eğitim alabilirsiniz."
-            ]
-          },
-          {
-            "question": "Q6. Banka ekstremde 18.000 ABD dolarından daha az bir tutar varsa öğrenci vizesine başvurabilir miyim?",
-            "answer": [
-              "Evet yapabilirsin. Lütfen aşağıda banka ekstresi gerekliliklerini bulun. <br />ESL, Conversation, IELTS™, Business+TOEIC programı, Duolingo : 9,000 USD (çalışma süresinin 24 haftasına kadar ise) <br />ESL, Conversation, IELTS™, Business+TOEIC programı, Duolingo : 18,000 USD (çalışma süresinin 48 haftasına kadar ise) <br />TOEFL® programı: 13,500 USD (çalışma süresinin 36 haftasına kadar ise) <br />*Banka ekstresi 3 ay içinde düzenlenmelidir."
-            ]
-          },
-          {
-            "question": "Q7. Başka bir ülkede yaşıyorsam öğrenci vizesine başvurabilir miyim?",
-            "answer": [
-              "Evet. Ancak öğrenci vizesi alma şansınızı artırmak için, ülkenizden öğrenci vizesine başvurmalısınız."
-            ]
-          },
-          {
-            "question": "Q8. Okulun ilk gününden birkaç hafta önce ABD'ye gelebilir miyim?",
-            "answer": [
-              "Evet, geçerli bir F1 vizesi ile ülkeye başlangıç tarihinden en fazla 30 gün önce girebilirsiniz."
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Finansal",
-        "lists": [
-          {
-            "question": "Q1. Aylık ödeme yapabilir miyim?",
-            "answer": [
-              "Evet, kısa süreli bir öğrenciyseniz aylık ödeme yapabilirsiniz (ESTA veya Turist Vizesi gibi F-1 olmayan vizelerle). Ancak, öğrenci vizesine başvurursanız, 12 haftalık bir minumum için kayıt yaptırmalısınız, aksi takdirde I-20'niz sadece 4 hafta olacaktır. ABD'ye geldikten sonra uzatmak isterseniz aylık olarak genişletebilirsiniz. Ancak, 12 haftadan daha uzun süre başvurursanız MLI'nın eğitim sisteminin daha düşük ücretler sunduğunu unutmayın. Lütfen bu indirim sisteminden yararlanın."
-            ]
-          },
-          {
-            "question": "Q2. Gelecek yıl için fiyatı artırmadan aylık taksitlerle ödeme yapabilir miyim?",
-            "answer": [
-              "Evet, fiyatı arttırmadan aylık ödeme yapabilirsiniz. Daha fazla bilgi için lütfen öğrenci danışmanlarımıza danışın."
-            ]
-          },
-          {
-            "question": "Q3. Burs alabilir miyim?",
-            "answer": [
-              "Hayır, burs vermiyoruz, ama çok hesaplıyız. Öğleden sonra ve akşam programlarımız sabah programlarından daha ucuzdur."
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Programlar",
-        "lists": [
-          {
-            "question": "Q1. Eger degistirmeye karar verirsem programı değiştirebilir miyim?",
-            "answer": [
-              "Evet, bir öğretmenin tavsiyesi ile programınızı her başlangıç tarihinin başında değiştirebilirsiniz."
-            ]
-          },
-          {
-            "question": "Q2. Hedef TOEFL®︎/IELTS™️ puanımı almam ne kadar sürer?",
-            "answer": [
-              "Genellikle IELTS'de 90 TOEFL puanı / 7 almak yaklaşık 6 ay veya 100 TOEFL puanı / 7.5 IELTS puanı almak 9 ay sürer."
-            ]
-          },
-          {
-            "question": "Q3. Değişim programı yapabilir miyim?",
-            "answer": [
-              "Hayır, burada ülkenizdeki akademik yılınızdan zamanınızı düşürebileceğiniz bir değişim programımız yok. Ancak, bizimle İngilizce dersleri alıp bir aile yanında veya yurtta yaşayabilirsiniz. Ayrıca, değişim programlarındakine benzer bir deneyim kazanarak okul sonrası aktivitelere katılabilirsiniz."
-            ]
-          },
-          {
-            "question": "Q4. Sertifika alabilir miyim?",
-            "answer": [
-              "Evet. MLI'da eğitiminizi bitirdikten sonra bir tamamlama veya katılım sertifikası alacaksınız."
-            ]
-          },
-          {
-            "question": "Q5. MLI'daki eğitimimi bitirdikten sonra, TOEFL veya IELTS puanı olmadan ABD'deki koleje transfer olabilir miyim?",
-            "answer": [
-              "Evet, Yüksek Orta Düzey ESL programımızı tamamlarsanız, belirli ortak kolejlere veya üniversitelere geçiş yapabilirsiniz. Ayrıntılar için aşağıdaki bağlantıya göz atın.", 
-              "<a href='/tr/going-to-college'>going-to-college</a>"
-            ]
-          },
-          {
-            "question": "Q6. Ortalama sınıf mevcudu nedir?",
-            "answer": [
-              "Ortalama sınıf mevcudu: 10 öğrenci'dir."
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Öğretmenler",
-        "lists": [
-          {
-            "question": "Q1. MLI'daki öğretmenlerin anadili ingilizce mi?",
-            "answer": [
-              "Evet, öğretmenlerimiz anadili İngilizce. Ayrıca, MLI öğretmenleri üniversite mezunudur ve en az 3 yıllık öğretmenlik deneyimine sahiptir."
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Öğrenci Statüsü",
-        "lists": [
-          {
-            "question": "Q1. Bir öğrencinin ESTA veya turist vizesi varsa, haftada kaç saat ders almasina izin verilir? ESTA veya turist vizesi öğrencileri için bir kurs veriyor musunuz?",
-            "answer": [
-              "ESTA veya Turist vizesi öğrencileri haftada 18 saatten fazla eğitim alamazlar. MLI, Pazartesi - Perşembe günleri toplam 15,8 saat süren Vacation ESL programını sunar."
-            ]
-          },
-          {
-            "question": "Q2. MLI'deki eğitimim sırasında tatil yapabilir miyim?",
-            "answer": [
-              "Evet, MLI'de 24 haftadan fazla eğitim aldığınızda, 4 veya 8 haftalık bir tatile çıkmaya hak kazanırsınız."
-            ]
-          },
-          {
-            "question": "Q3. 8 haftadan daha kısa veya daha uzun tatil yapabilir miyim?",
-            "answer": [
-              "Evet, 4 haftalık veya 8 haftalık tatil seçebilirsiniz."
-            ]
-          },
-          {
-            "question": "Q4. Programı kısaltabilir ve başka bir okula transfer edebilir miyim?",
-            "answer": [
-              "Evet, yapabilirsiniz, ancak programı kısaltırsanız, devamsizlik ve akademik gereksinimleri karşıladığınız sürece, programınız bittikten sonra 15 gün içinde transfer olmaniz gerekmektedir."
-            ]
-          },
-          {
-            "question": "Q5. Grace period nedir ?",
-            "answer": [
-              "Grace period, okullar arasında geçiş, ülkeye geri dönme ve durumunuzu değiştirme gibi belirli olaylarla ilgilenmek için öğrencilere verilen sürelerdir. Grace döneminin kaç günü verileceği, MLI'daki durumunuza ve eğitim sürenize bağlıdır. Daha fazla bilgi için lütfen öğrenci danışmanınıza başvurun."
-            ]
-          },
-          {
-            "question": "Q6. F-1 Vizemi ABD'de uzatabilir miyim?",
-            "answer": [
-              "Hayır, F-1 vizenizi yalnızca ABD dışından yenileyebilirsiniz. F-1 vizesini kendi ülkeniz dışındaki bir ülkede yenileyebilirsiniz. Bununla birlikte, ABD Dışişleri Bakanlığı ülkenizdeki ABD Büyükelçiliği veya Konsolosluğu'nda vizenizi yenilemenizi tavsiye eder."
-            ]
-          },
-          {
-            "question": "Q7. MLI, bir STATU DEĞİŞİMİ / STATU UZATILMASI konusunda bana yardımcı olabilir mi? (I-539)",
-            "answer": [
-              "Evet, MLI'nin bu alanda uzmanlaşmış ve statü değişikliği başvurusunda bulunmanıza yardımcı olabilecek bir avukatı vardır. Evet, MLI'nin bu alanda uzmanlaşmış bir statü değişikliği başvurusunda bulunmanıza yardımcı olabilecek bir avukatı vardır."
-            ]
-          },
-          {
-            "question": "Q8. Okulunuzda ne kadar süre eğitim alabilirim?",
-            "answer": [
-              "MLI'da en fazla 3 yıl eğitim alabilirsiniz."
-            ]
-          },
-          {
-            "question": "Q9. Kursum bittikten sonra Amerika Birleşik Devletleri'nde ne kadar kalabilirim?",
-            "answer": [
-              "Programınızı iyi bir akademik ve devam durumu ile tamamladığınız sürece, programınızı tamamladıktan sonra ABD'den ayrılmak için en fazla 60 gününüz vardır."
-            ]
-          },
-          {
-            "question": "Q10. Sosyal Güvenlik Numarası alabilir miyim?",
-            "answer": [
-              "Ne yazık ki hayır. Bununla birlikte, bir OPT alırsanız, bir Sosyal Güvenlik Numarası alabilirsiniz."
-            ]
-          },
-          {
-            "question": "Q11. Öğrenci Visa ile çalışabilir miyim?",
-            "answer": [
-              "Ne yazık ki hayır. F-1 vizeniz varsa, ABD İç Güvenlik Bakanlığı'ndan (USDHS) izin almadıkça kampüs dışında çalışamazsınız. Öğrenci vizesi olan öğrencilerin haftada en fazla 20 saat okullarında çalışmalarına izin verilir."
-            ]
-          },
-          {
-            "question": "Q12. Kursun sonunda yeşil kartımı alabilir miyim?",
-            "answer": [
-              "Ne yazık ki hayır. Daimi oturma izni almak için lütfen uygunluk koşullarını kontrol edin:",
-              "<a href='https://www.usa.gov/green-cards' target='_blank'>https://www.usa.gov/green-cards</a>"
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Kitaplar",
-        "lists": [
-          {
-            "question": "Q1. Kitapları satın almak yerine kiralayabilir miyim?",
-            "answer": [
-              "Evet, kitaplarınızı haftada 6 dolar'a kiralayabilirsiniz."
-            ]
-          },
-          {
-            "question": "Q2. Programıma başlamadan önce kitapları online satın alabilir miyim?",
-            "answer": [
-              "Evet, online olarak bazı kitaplar bulmak mümkün, ancak MLI orijinal kitapları sadece MLI'da satılmaktadir."
-            ]
-          },
-          {
-            "question": "Q3. Program ücreti ders kitabı ücretlerini içeriyor mu?",
-            "answer": [
-              "Öğrenim ücretine ders kitapları dahil DEĞİLDİR. Öğrenciler ders kitaplarını kendi başlarına veya okuldan satın alabilirler. Ders kitapları, programa bağlı olarak 12 haftada 90 $ - 230.00 $ arasında değişiyor."
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Öğrenci servisi",
-        "lists": [
-          {
-            "question": "Q1. MLI konaklama sağlıyor mu?",
-            "answer": [
-              "Evet, MLI'nın her kampüse yakın yurtlar ve aile yanında konaklama imkanı sunan bir ortak şirketi olan ABD Destek Hizmetleri A.Ş. vardır. Web sitesinde daha fazla ayrıntı bulabilirsiniz. bağlantı: <br /><a href='https://usssinc.net' target='_blank'>https://usssinc.net</a>"
-            ]
-          },
-          {
-            "question": "Q2. Uluslararası öğrencilere sağlık sigortası sağlıyor musunuz?",
-            "answer": [
-              "Evet, ortağımız MLI öğrencileri için sağlık sigortası sağlar. Lütfen şu bağlantıyı ziyaret edin:", 
-              "<a href='https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php' target='_blank'>https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php</a>",
-              "ABD'deki sağlık maliyetleri çok yüksek olduğu için tüm öğrencilerimize sigortalı olmalarını önemle tavsiye ederiz."
-            ]
-          },
-          {
-            "question": "Q3. Öğrenci vizesi ile ehliyet almak mümkün müdür?",
-            "answer": [
-              "Evet, DMV'de yazılı ve sürüş sınavını geçtiğiniz sürece F-1 vizenizle geçerli bir ehliyet almak mümkündür:", 
-              "<a href='https://i94.cbp.dhs.gov/I94/#/home' target='_blank'>https://i94.cbp.dhs.gov/I94/#/home</a>"
-            ]
-          },
-          {
-            "question": "Q4. Üniversiteye geçiş yapmama yardım eder misin?",
-            "answer": [
-              "Evet, MLI, üniversiteye geçişte size yardımcı olacak danışmanlık hizmetleri sunmaktadır. Ayrıntılar için aşağıdaki bağlantıya göz atın lütfen. <br /> <a href='/tr/going-to-college'>going-to-college</a>"
-            ]
-          },
-          {
-            "question": "Q5. Öğrenciler için kampüs içi otoparkınız var mı?",
-            "answer": [
-              "Evet, <br>Westwood kampüs: Okul doğrulaması ile 4,5 saat için 8,40 ABD doları<br>Hollywood kampüsü: Okul doğrulaması ile 4,5 saat için 6 ABD doları"
-            ]
-          },
-          {
-            "question": "Q6. TAP (Bus Pass: METRO) kartı için öğrenci indirimi nasıl alabilirim?",
-            "answer": [
-              "TAP kartınızda %50 öğrenci indirimi almak için bu web sitesindeki talimatları izleyin. <br> <a href='https://www.taptogo.net/Reduced_Fare#college'>https://www.taptogo.net/Reduced_Fare#college</a>"
-            ]
-          },
-          {
-            "question": "Q7. Ne tür etkinlikler yaşıyorsunuz?",
-            "answer": [
-              "MLI hem akademik hem de eğlenceli ders dışı etkinlikler sunar. Akademik faaliyetler arasında üniversite ziyaretleri, ev ödevi yardımı, müze gezileri ve daha fazlası yer alır. <br>Ders dışı etkinlikler arasında yürüyüş, Disneyland, Universal Studios vb. bulunur. Aylık etkinliklerin listesi için lütfen info@mliesl.edu ile iletişime geçin."
-            ]
-          },
-          {
-            "question": "Q8. Aile yanında özel banyo sunuluyormu ?",
-            "answer": [
-              "Evde özel banyo bulundurmak oldukça zordur. Ancak, özel banyo sağlayan bazı ev sahibi ailelerimiz var. Aile yanında kalmak için başvururken lütfen özel bir talepte bulunun. Yurtlarımızda özel banyo seçenekleri bulunmaktadır."
-            ]
-          },
-          {
-            "question": "Q9. Vejetaryen bir aile yanında konaklayabilir miyim?",
-            "answer": [
-              "Evet, Westwood ve Hollywood'da vejetaryen yemekler hazırlayabilen ailelerimiz var. Aile yanında kalmak için başvururken lütfen özel bir talepte bulunun."
-            ]
-          },
-          {
-            "question": "Q10. Aile yanında konaklama yeri okula ne kadar uzaklıktadır?",
-            "answer": [
-              "Toplu taşıma araçları ile yaklaşık 30 - 60 dk."
-            ]
-          },
-          {
-            "question": "Q11. Yurtların okula uzaklığı ne kadar ?",
-            "answer": [
-              "Yürüme veya toplu taşıma ile yaklaşık 10 - 30 dk."
-            ]
-          },
-          {
-            "question": "Q12. Yurtlarda kaç banyo var? Özel banyo var mı?",
-            "answer": [
-              "Banyo sayısı yatakhaneye bağlıdır.Özel bir yatak odanız varsa özel banyo alma imkanı vardır, ancak bu yatakhanenin müsaitliğine bağlıdır. Bu garanti edilemez. Yurt için başvururken lütfen özel bir talepte bulununuz."
-            ]
-          },
-          {
-            "question": "Q13. Belirli bir yurt yeri rezervasyonu yapabilir miyim?",
-            "answer": [
-              "Öğrencilerimizi tercih ettikleri yurtlara yerleştirmek için elimizden geleni yapıyoruz. Lütfen ilk tercihinizi alacağınızı garanti etmediğimizi unutmayın. Öğrenciler kampüslerine yakın bir yurda yerleştirilir. <br>*Varışınızdan iki hafta önce, teyit edilen yurt konumunuzla birlikte son bir onay alacaksınız. <br>Westwood Kampüsü: Brockton / Century City / Bundy / Mayfielad <br>Hollywood Kampüsü: Poinsettia / Nonrth Hollywood"
-            ]
-          }
-        ]
-      }
-    ]
-  }
+  "pageTitle": "Sıkça Sorulan Sorular | Mentor Language Institute",
+  "pageDescription": "Mentor Language Institute'a kabul, ücretler, programlar, İngilizce dersleri, öğrenci statüsü ve öğrenci hizmetleri hakkında sıkça sorulan sorular.",
+  "title": "Sıkça Sorulan Sorular",
+  "types": [
+    {
+      "title": "Kabul",
+      "lists": [
+        {
+          "question": "Q1. I-20 için hangi belgelere ihtiyacım var ve almak ne kadar sürer?",
+          "answer": [
+            "Online başvuruyu gönderin ve iade edilmeyen 150 $ işlem ücretini ödeyin.<br />Size göndereceğimiz online I-20 Talep Formu'nu doldurun ve şunları yükleyin:<br />• Pasaportunuzun bir kopyası (fotoğraf sayfası)<br />• Sizin veya sponsorunuzun adına, başvuru tarihinizden önceki 3 ay içinde düzenlenmiş bir banka hesap dökümü<br />Başvurunuzu, ilk ödemenizi ve belgelerinizi onayladıktan sonra Form I-20'nizi, Kabul Mektubunuzu ve talep etmeniz halinde SEVIS I-901 ücret makbuzunuzu e-posta ile göndereceğiz.<br /><br />I-20'niz e-posta ile gönderilir. FedEx ile gönderilmesini isterseniz isteğe bağlı 120 $ ücret alınır. Lütfen istediğiniz başlangıç tarihinden en az 2 ay önce başvurun. Transfer öğrencilerinin gereklilikleri farklıdır; \"<a href='https://mliesl.edu/how-to-apply/student-visa-f1/transfer-students/' target='_blank'>F-1 öğrencisi olarak MLI'ye nasıl transfer olabilirim?</a>\" sorusuna bakın."
+          ]
+        },
+        {
+          "question": "Q2. MLI'de okumak için F-1 öğrenci vizesine nasıl başvururum?",
+          "answer": [
+            "MLI'ye başvurun ve Form I-20'nizi alın. Ardından I-901 SEVIS ücretini ödeyin, DS-160 formunu doldurun ve vize başvurusu ile mülakat için ABD büyükelçiliği veya konsolosluğunun talimatlarını izleyin."
+          ]
+        },
+        {
+          "question": "Q3. MLI'de derslere ne zaman başlayabilirim?",
+          "answer": [
+            "Yaklaşan başlangıç tarihleri için <a href='https://mliesl.edu/school-calendar/' target='_blank'>MLI Okul Takvimi'ne</a> bakın. Kabul Ofisi, programınız, kampüsünüz ve kayıt kategoriniz için hangi tarihlerin uygun olduğunu teyit edebilir. F-1 programlarının belirli başlangıç tarihleri vardır. Vacation ESL genellikle pazartesi, pazartesi okul tatiliyse salı günü başlar."
+          ]
+        },
+        {
+          "question": "Q4. MLI'ye nasıl başvururum?",
+          "answer": [
+            "Bir program, kampüs ve başlangıç tarihi seçin, ardından <a href='https://mliesl.edu/admission/' target='_blank'>online başvurumuzu</a> doldurun. Kaydınız için hangi belge ve ücretlerin geçerli olduğunu Kabul Ofisi size bildirecektir."
+          ]
+        },
+        {
+          "question": "Q5. F-1 öğrencisi olarak MLI'ye nasıl transfer olabilirim?",
+          "answer": [
+            "MLI'ye başvurun ve mevcut I-20'niz ile planladığınız başlangıç tarihini Kabul Ofisi'ne iletin. Transfer için uygunsanız, mevcut okulunuz ve MLI SEVIS devir (release) tarihini koordine eder. Kampüsünüzün transfer formu ve son tarihleri için Kabul Ofisi'ne danışın."
+          ]
+        },
+        {
+          "question": "Q6. MLI'yi ziyaret edebilir veya ücretsiz deneme dersine katılabilir miyim?",
+          "answer": [
+            "Evet. Ders talep etmek için web sitemizdeki Free Trial seçeneğini kullanın ya da kampüs ziyareti ayarlamak için Kabul Ofisi ile iletişime geçin. Kampüs, tarih ve saati sizinle teyit edeceğiz."
+          ]
+        },
+        {
+          "question": "Q7. MLI'ye kayıt olmak için kaç yaşında olmam gerekir?",
+          "answer": [
+            "MLI'nin normal İngilizce programlarına kayıt olabilmek için başvuru sahiplerinin en az 18 yaşında olması gerekir."
+          ]
+        },
+        {
+          "question": "Q8. I-20 nedir?",
+          "answer": [
+            "I-20 formu, sertifikalı bir okula kabul edilen öğrencilere okul ve Öğrenci ve Değişim Ziyaretçisi Programı (SEVP) tarafından düzenlenir; öğrencinin Amerika Birleşik Devletleri'ne geliş amacının esas olarak eğitim olduğunu gösterir."
+          ]
+        },
+        {
+          "question": "Q9. I-901 nedir?",
+          "answer": [
+            "Öğrenci vizesine başvurmadan veya yeni bir I-20 ile ABD'ye girmeden önce, ABD göçmenlik makamları I-901 Öğrenci ve Değişim Ziyaretçisi Bilgi Sistemi (SEVIS) ücreti olarak 350 $ ödemenizi zorunlu tutar. ABD büyükelçiliğinde öğrenci vizesine başvururken I-901'i (SEVIS ücret makbuzu) göstermeniz gerekir."
+          ]
+        },
+        {
+          "question": "Q10. I-94 nedir?",
+          "answer": [
+            "I-94 (Giriş-Çıkış Kaydı), ABD Gümrük ve Sınır Koruma Teşkilatı tarafından ABD vatandaşı veya yasal daimi oturum sahibi olmayan kişilerin ABD'ye giriş ve çıkışlarını takip etmek için kullanılır. ABD'ye girdiğinizde gümrük yetkilileri giriş tarihinizi ve statünüzü sisteme kaydeder. I-94 bilgilerinize <a href='https://i94.cbp.dhs.gov/home' target='_blank'>https://i94.cbp.dhs.gov/home</a> adresinden ulaşabilirsiniz."
+          ]
+        },
+        {
+          "question": "Q11. Öğrenci vizemin süresi dolmuş olsa bile okuyabilir miyim?",
+          "answer": [
+            "Evet. ABD'de eğitiminize devam ettiğiniz ve I-20 (SEVIS) statünüzü aktif tuttuğunuz sürece MLI'ye transfer olup eğitim alabilirsiniz."
+          ]
+        },
+        {
+          "question": "Q12. Banka hesap dökümümde 18.000 $'dan az görünüyorsa öğrenci vizesine başvurabilir miyim?",
+          "answer": [
+            "Evet, başvurabilirsiniz. Banka hesap dökümü gereklilikleri aşağıdadır. ESL, Conversation, IELTS™, Business+TOEIC programı, Duolingo: 9.000 $ (eğitim süresi 24 haftaya kadar ise). ESL, Conversation, IELTS™, Business+TOEIC programı, Duolingo: 18.000 $ (eğitim süresi 48 haftaya kadar ise). TOEFL® programı: 13.500 $ (eğitim süresi 36 haftaya kadar ise). *Banka hesap dökümü son 3 ay içinde düzenlenmiş olmalıdır."
+          ]
+        },
+        {
+          "question": "Q13. Başka bir ülkede yaşıyorsam öğrenci vizesine başvurabilir miyim?",
+          "answer": [
+            "Evet. Ancak öğrenci vizesi alma şansınızı artırmak için vizeye kendi ülkenizden başvurmanızı öneririz."
+          ]
+        },
+        {
+          "question": "Q14. Okulun ilk gününden birkaç hafta önce ABD'ye gelebilir miyim?",
+          "answer": [
+            "Evet. Geçerli bir F-1 vizesiyle başlangıç tarihinizden en fazla 30 gün önce ülkeye girebilirsiniz."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ücretler",
+      "lists": [
+        {
+          "question": "Q1. MLI'de okumak ne kadar tutar?",
+          "answer": [
+            "Eğitim ücreti program, ders saatleri ve hafta sayısına göre değişir. Tercih ettiğiniz tarihler ve kampüsle birlikte Kabul Ofisi'nden ayrıntılı bir fiyat teklifi isteyin. Konaklamanın dahil edilmesini isterseniz bize bildirin. Tahmini maliyet için <a href='https://mliesl.edu/price-auto/' target='_blank'>Fiyat Hesaplayıcımızı</a> kullanın."
+          ]
+        },
+        {
+          "question": "Q2. Eğitim ücreti ne zaman ödenir ve aylık taksitle ödeyebilir miyim?",
+          "answer": [
+            "Faturanızda son ödeme tarihi ve kullanılabilecek ödeme yöntemleri yer alır. Aylık taksitlerle ödeme yapabilirsiniz (her modülün sonunda veya her 4 haftada bir ödeme). Kayıt türünüze uygun taksit seçenekleri için kayıt olmadan önce Kabul Ofisi'ne danışın."
+          ]
+        },
+        {
+          "question": "Q3. Kaydımı iptal edersem, okulu bırakırsam veya başlangıç tarihimi ertelemem gerekirse ne olur?",
+          "answer": [
+            "Planlarınız değişir değişmez Kabul Ofisi ile iletişime geçin. İptal ve iade koşulları kayıt sözleşmenizde açıklanmıştır. Varsa iade tutarını ve daha ileri bir başlangıç tarihine geçip geçemeyeceğinizi Kabul Ofisi teyit edebilir."
+          ]
+        },
+        {
+          "question": "Q4. Aylık ödeme yapabilir miyim?",
+          "answer": [
+            "Evet, bir taksit planı oluşturup her 4 haftada bir ödeme yapabilirsiniz.<br />Ayrıca uzun dönem indirimli fiyatlarımızdan yararlanmak için daha uzun bir süreye kayıt olup yine de her 4 haftada bir ödeme yapmayı seçebilirsiniz."
+          ]
+        },
+        {
+          "question": "Q5. Burs alabilir miyim?",
+          "answer": [
+            "Hayır, burs sunmuyoruz ancak fiyatlarımız oldukça uygundur. Öğleden sonra ve akşam programlarımız sabah programlarından daha ucuzdur."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Programlar",
+      "lists": [
+        {
+          "question": "Q1. MLI hangi İngilizce programlarını sunuyor?",
+          "answer": [
+            "General ESL ve Conversation programlarının yanı sıra sınav hazırlık ve diğer seçenekler sunuyoruz. Seçim yapmanıza yardımcı olabilmemiz için mevcut seviyenizi, hedeflerinizi ve tercih ettiğiniz kampüsü bize bildirin."
+          ]
+        },
+        {
+          "question": "Q2. Dersler hangi günlerde ve saatlerde yapılıyor?",
+          "answer": [
+            "Sabah ESL dersleri genellikle pazartesi-perşembe 9:00-13:15 arasında yapılır. Öğleden sonra Conversation dersleri genellikle pazartesi-perşembe 13:45-18:00 arasında yapılır. Açıldığında akşam Conversation dersleri pazartesi ve çarşamba 18:30-22:45 arasında yapılır. Ders programınızı ve haftalık ders saatlerinizi Kabul Ofisi ile teyit edin."
+          ]
+        },
+        {
+          "question": "Q3. Yeni başlayanlar kayıt olabilir mi? Seviyemi nasıl belirliyorsunuz?",
+          "answer": [
+            "Evet. General ESL bir başlangıç seviyesi içerir. Mevcut İngilizce seviyenize uygun sınıfa yerleştirmek için bir seviye tespit sınavı uyguluyoruz."
+          ]
+        },
+        {
+          "question": "Q4. MLI TOEFL, IELTS veya TOEIC hazırlık kursu sunuyor mu?",
+          "answer": [
+            "MLI, TOEFL ve IELTS hazırlık kursları ile Business plus TOEIC programı sunar. Kampüsünüzde hangi kursların mevcut olduğunu ve katılmak için hangi İngilizce seviyesine ihtiyacınız olduğunu Kabul Ofisi'ne sorun."
+          ]
+        },
+        {
+          "question": "Q5. MLI'deki eğitimimi bitirdikten sonra TOEFL® veya IELTS™ puanı olmadan bir ABD kolejine veya üniversitesine geçiş yapabilir miyim?",
+          "answer": [
+            "Evet. MLI'nin seçili partner kolej ve üniversitelerle geçiş (pathway) anlaşmaları vardır. High Intermediate ESL programımızı tamamlarsanız bazı partner kurumlar bunu İngilizce yeterlilik belgesi olarak kabul eder. Diğer kabul şartlarını her kurum kendisi belirler. MLI ayrıca geçişinize yardımcı olmak için danışmanlık hizmeti de sunar. <a href='https://mliesl.edu/going-to-college/' target='_blank'>Geçiş ayrıntılarına</a> bakın."
+          ]
+        },
+        {
+          "question": "Q6. Online ders alabilir miyim?",
+          "answer": [
+            "MLI'nin normal grup programları Los Angeles kampüslerimizde yüz yüze yapılır. Online özel ders arıyorsanız güncel durum için Kabul Ofisi'ne danışın."
+          ]
+        },
+        {
+          "question": "Q7. MLI'nin kampüsleri nerede ve aralarında nasıl seçim yaparım?",
+          "answer": [
+            "MLI'nin Los Angeles'ta iki kampüsü vardır. <a href='https://mliesl.edu/westwood/' target='_blank'>Westwood</a> UCLA'ya, <a href='https://mliesl.edu/hollywood/' target='_blank'>Hollywood</a> ise Hollywood/Highland metro istasyonuna yakındır. Tercih ettiğiniz programı ve ders saatlerini bize bildirin, kampüsleri karşılaştırmanıza yardımcı olalım."
+          ]
+        },
+        {
+          "question": "Q8. İstersem okul içinde program değiştirebilir miyim?",
+          "answer": [
+            "Evet. Öğretmeninizin yönlendirmesiyle her başlangıç tarihinde programınızı değiştirebilirsiniz."
+          ]
+        },
+        {
+          "question": "Q9. Hedeflediğim TOEFL®/IELTS™ puanına ulaşmam ne kadar sürer?",
+          "answer": [
+            "Genellikle TOEFL'da 90 / IELTS'te 7 puana ulaşmak yaklaşık 9 ay, TOEFL'da 100 / IELTS'te 7,5 puan almak ise yaklaşık 12 ay sürer."
+          ]
+        },
+        {
+          "question": "Q10. Değişim programına katılabilir miyim?",
+          "answer": [
+            "Hayır, buradaki sürenizin kendi ülkenizdeki akademik yılınızdan sayılabileceği bir değişim programımız yok. Ancak gelip bizimle İngilizce dersleri alabilir, bir ev sahibi ailenin yanında veya öğrenci yurdunda kalabilirsiniz. Ayrıca ders sonrası etkinliklere katılarak değişim programlarındakine benzer bir deneyim yaşayabilirsiniz."
+          ]
+        },
+        {
+          "question": "Q11. Sertifika alır mıyım?",
+          "answer": [
+            "Evet. MLI'deki eğitiminizi tamamladığınızda bir tamamlama veya katılım sertifikası alırsınız."
+          ]
+        },
+        {
+          "question": "Q12. Ortalama sınıf mevcudu kaç kişidir?",
+          "answer": [
+            "Ortalama sınıf mevcudu 10 öğrencidir."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "İngilizce Dersleri",
+      "lists": [
+        {
+          "question": "Q1. MLI öğretmenleri anadili İngilizce olan kişiler mi?",
+          "answer": [
+            "Evet, öğretmenlerimizin anadili İngilizcedir. Ayrıca MLI öğretmenleri üniversite mezunudur ve en az 3 yıllık öğretmenlik deneyimine sahiptir."
+          ]
+        },
+        {
+          "question": "Q2. Ders kitapları eğitim ücretine dahil mi?",
+          "answer": [
+            "Hayır. Ders kitapları ayrıca faturalandırılır. Öğrenciler kitapları kendileri veya okuldan satın alabilir. Ders kitapları programa bağlı olarak her 12 hafta için 90 $ ile 230 $ arasındadır. Sınıfınızda kullanılan materyaller ve kiralama seçenekleri için Kabul Ofisi'ne danışın."
+          ]
+        },
+        {
+          "question": "Q3. Kitapları satın almak yerine kiralayabilir miyim?",
+          "answer": [
+            "Evet, kitaplarınızı haftalık kitap başına 6 $ karşılığında kiralayabilirsiniz."
+          ]
+        },
+        {
+          "question": "Q4. Programım başlamadan önce kitapları online satın alabilir miyim?",
+          "answer": [
+            "Evet, bazı kitapları online bulmak mümkündür ancak MLI'nin özgün kitapları yalnızca MLI'de satılır."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Öğrenci Statüsü",
+      "lists": [
+        {
+          "question": "Q1. ABD'yi ESTA veya turist vizesiyle ziyaret ederken kısa süreli bir İngilizce kursuna katılabilir miyim?",
+          "answer": [
+            "ESTA veya turist vizeniz (B1/B2) varsa, yarı zamanlı Vacation ESL programımıza (haftada 16 saat) kayıt olabilirsiniz. Ayrıntılar için lütfen bizimle iletişime geçin."
+          ]
+        },
+        {
+          "question": "Q2. ABD'deyken F-1 öğrenci statüsüne geçebilir miyim? MLI yardımcı olabilir mi?",
+          "answer": [
+            "Mevcut statünüze bağlı olarak ABD içinden USCIS'e statü değişikliği (Form I-539) için başvurabilirsiniz. MLI'nin bu alanda uzmanlaşmış ve başvurunuzda size yardımcı olabilecek bir avukatı vardır. I-20 ve zamanlama hakkında MLI Kabul Ofisi'ne danışın. Mevcut statünüz planladığınız eğitime izin vermiyorsa, eğitime başlamadan önce USCIS onayını bekleyin."
+          ]
+        },
+        {
+          "question": "Q3. MLI'de ne kadar süre okuyabilirim ve en kısa kayıt süresi nedir?",
+          "answer": [
+            "MLI'de en fazla 3 yıl okuyabilirsiniz. F-1 vizesine ihtiyacı olmayan öğrenciler için bazı seçenekler bir haftadan başlar. F-1 öğrencileri için asgari kayıt süresi ve bir seviyeyi veya programı tamamlamak için gereken süre değişiklik gösterir. Tercih ettiğiniz kurs ve tarihler için Kabul Ofisi'ne danışın."
+          ]
+        },
+        {
+          "question": "Q4. F-1 statüsüyle okurken ABD'de çalışabilir miyim?",
+          "answer": [
+            "F-1 vizeli öğrencilerin, dersler devam ederken genellikle kendi okullarının kampüsünde haftada en fazla 20 saat çalışmasına izin verilir."
+          ]
+        },
+        {
+          "question": "Q5. Eşim veya çocuklarım F-2 vizesiyle ABD'de bana katılabilir mi?",
+          "answer": [
+            "Eşiniz ve 21 yaşından küçük evlenmemiş çocuklarınız F-2 vizesine başvurabilir. Her bir bağımlı aile üyesi için ayrı Form I-20 ve gerekli belgeler hakkında MLI Kabul Ofisi'ne danışın. F-2 bağımlıları ayrıca I-901 SEVIS ücreti ödemez."
+          ]
+        },
+        {
+          "question": "Q6. Zaten F-2 statüm varsa MLI'de İngilizce dersi alabilir miyim?",
+          "answer": [
+            "F-2 bağımlıları genellikle yetkili bir okulda tam zamanlıdan daha az bir programa kayıt olabilir. Mevcut yarı zamanlı seçenekleri ve haftalık ders saatlerini teyit edebilmemiz için statünüzü ve tercih ettiğiniz kursu MLI Kabul Ofisi'ne bildirin."
+          ]
+        },
+        {
+          "question": "Q7. MLI'deki eğitimim sırasında tatil yapabilir miyim?",
+          "answer": [
+            "Evet. MLI'deki ilk 24 haftanızı tamamlayıp gereklilikleri (not gereklilikleri ve asgari devam gereklilikleri) karşıladıktan sonra bir sonraki döneme kayıt olmanız gerekir."
+          ]
+        },
+        {
+          "question": "Q8. 8 haftadan kısa veya uzun tatil yapabilir miyim?",
+          "answer": [
+            "Evet, 4 haftalık veya 8 haftalık tatil seçebilirsiniz."
+          ]
+        },
+        {
+          "question": "Q9. Programı kısaltıp başka bir okula transfer olabilir miyim?",
+          "answer": [
+            "Evet, olabilirsiniz. Ancak programı kısaltırsanız, devam ve akademik gereklilikleri karşılamak koşuluyla programınız bittikten sonraki 15 gün içinde transfer olmanız gerekir."
+          ]
+        },
+        {
+          "question": "Q10. Grace period (ek süre) nedir?",
+          "answer": [
+            "Grace period, bir F-1 öğrencisinin programı bittikten sonra ayrılmaya hazırlanmak veya yasal statüsünü korumak (örneğin başka bir okula transfer olarak veya statü değişikliğine başvurarak) için ABD'de kalabileceği süredir.<br />• Programınızı tamamladıysanız: 60 gün<br />• MLI DSO'sunun onayıyla okuldan ayrıldıysanız: 15 gün<br />• Statünüzü korumadıysanız (ör. düşük devam): ek süre yoktur, derhal ayrılmanız gerekir<br />Ek süre boyunca derslere katılamazsınız. Lütfen programınız bitmeden önce DSO'muzla görüşün."
+          ]
+        },
+        {
+          "question": "Q11. F-1 vizemi ABD'de uzatabilir miyim?",
+          "answer": [
+            "Hayır, F-1 vizenizi yalnızca ABD dışında yenileyebilirsiniz. F-1 vizesini kendi ülkeniz dışında bir ülkede yenilemek de mümkündür. Ancak ABD Dışişleri Bakanlığı, vizenizi kendi ülkenizdeki ABD Büyükelçiliği veya Konsolosluğunda yenilemenizi önerir. Vizenizin süresi dolmuş olsa bile, geçerli bir I-20'niz olduğu ve tam zamanlı bir programa kayıtlı olduğunuz sürece statünüzü koruyarak ABD'de kalabilir ve eğitiminize devam edebilirsiniz."
+          ]
+        },
+        {
+          "question": "Q12. Kursumu bitirdikten sonra ABD'de ne kadar kalabilirim?",
+          "answer": [
+            "Programınızı iyi akademik başarı ve devamla tamamlarsanız, programınızı bitirdikten sonra ABD'den ayrılmak için en fazla 60 gününüz olur."
+          ]
+        },
+        {
+          "question": "Q13. Sosyal Güvenlik Numarası (SSN) alabilir miyim?",
+          "answer": [
+            "Maalesef hayır. Ancak OPT alırsanız Sosyal Güvenlik Numarası alabilirsiniz."
+          ]
+        },
+        {
+          "question": "Q14. Kursun sonunda green card alabilir miyim?",
+          "answer": [
+            "Maalesef hayır. Lütfen <a href='https://www.usa.gov/green-card-permanent-resident-immigrant-visa' target='_blank'>daimi oturum sahibi olma şartlarını</a> inceleyin."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Öğrenci Hizmetleri",
+      "lists": [
+        {
+          "question": "Q1. MLI yurt veya ev sahibi aile (homestay) bulmama yardımcı olabilir mi?",
+          "answer": [
+            "Evet. Konaklama partnerimiz U.S. Support Services Inc., her kampüse yakın öğrenci yurtları ve ev sahibi aileler ayarlar. Müsaitlik ve fiyatları kontrol edebilmemiz için kampüsünüzü, tarihlerinizi ve oda tercihlerinizi bize bildirin. Daha fazla bilgi için <a href='https://usssinc.net/' target='_blank'>U.S. Support Services web sitesine</a> bakın."
+          ]
+        },
+        {
+          "question": "Q2. Los Angeles Uluslararası Havalimanı'ndan (LAX) karşılama ayarlayabilir misiniz?",
+          "answer": [
+            "Konaklama partnerimiz U.S. Support Services Inc., LAX'ten karşılama ayarlayabilir. Rezervasyon yapmadan önce müsaitlik, ücretler ve vermeniz gereken uçuş bilgileri hakkında bilgi alın."
+          ]
+        },
+        {
+          "question": "Q3. Ne tür etkinlikler veya organizasyonlar sunuyorsunuz?",
+          "answer": [
+            "MLI, her ay değişen akademik ve eğlenceli ders dışı etkinlikler sunar. Akademik etkinlikler arasında üniversite ziyaretleri, ödev yardımı, müze gezileri ve daha fazlası yer alır. Ders dışı etkinlikler arasında doğa yürüyüşü, Disneyland, Universal Studios vb. bulunur. Yaklaşan etkinlikler, kayıt ve olası ücretler için etkinlik takvimine bakın veya info@mliesl.edu adresiyle iletişime geçin."
+          ]
+        },
+        {
+          "question": "Q4. Sağlık sigortası sağlıyor musunuz?",
+          "answer": [
+            "Evet, partnerimiz MLI öğrencileri için sağlık sigortası sunmaktadır. <a href='https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php' target='_blank'>International Student Insurance</a>'ı ziyaret edin. ABD'de sağlık harcamaları çok yüksek olduğu için tüm öğrencilerimizin sigorta yaptırmasını önemle tavsiye ederiz."
+          ]
+        },
+        {
+          "question": "Q5. Öğrenci vizesiyle ehliyet almak mümkün mü?",
+          "answer": [
+            "Evet, DMV'deki yazılı sınavı ve direksiyon sınavını geçmek koşuluyla F-1 vizenizle geçerli bir ehliyet alabilirsiniz: <a href='https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/' target='_blank'>California DMV ehliyet bilgileri</a>."
+          ]
+        },
+        {
+          "question": "Q6. Kampüste öğrenciler için otopark var mı?",
+          "answer": [
+            "Evet. Westwood kampüsü: okul onayı ile 4,5 saat için 10,70 $. Hollywood kampüsü: okul onayı ile 5 saat için 6,00 $."
+          ]
+        },
+        {
+          "question": "Q7. TAP kartı (otobüs, metro) için öğrenci indirimini nasıl alabilirim?",
+          "answer": [
+            "TAP kartınızda %50 öğrenci indirimi almak için <a href='https://www.taptogo.net/Reduced_Fare#college' target='_blank'>TAP indirimli ücretler sayfasındaki</a> talimatları izleyin."
+          ]
+        },
+        {
+          "question": "Q8. Ev sahibi ailenin yanında özel banyom olabilir mi?",
+          "answer": [
+            "Ev sahibi aile yanında özel banyo bulmak oldukça zordur. Ancak özel banyo sunan bazı ev sahibi ailelerimiz vardır. Homestay başvurusu yaparken lütfen özel talepte bulunun. Not: Yurtlarımızda özel banyolu seçenekler mevcuttur."
+          ]
+        },
+        {
+          "question": "Q9. Vejetaryen bir ev sahibi bulabilir miyim?",
+          "answer": [
+            "Evet, vejetaryen yemek hazırlayabilen ev sahibi ailelerimiz var. Homestay başvurusu yaparken lütfen özel talepte bulunun."
+          ]
+        },
+        {
+          "question": "Q10. Ev sahibi ailenin evi okula ne kadar uzaklıkta?",
+          "answer": [
+            "Toplu taşımayla yaklaşık 30-60 dakika."
+          ]
+        },
+        {
+          "question": "Q11. Yurtlar okula ne kadar uzaklıkta?",
+          "answer": [
+            "Yürüyerek veya toplu taşımayla yaklaşık 10-30 dakika."
+          ]
+        },
+        {
+          "question": "Q12. Yurtlarda kaç banyo var? Özel banyo mümkün mü?",
+          "answer": [
+            "Banyo sayısı yurda göre değişir. Tek kişilik odanız varsa özel banyo alma ihtimaliniz vardır ancak bu yurdun müsaitliğine bağlıdır ve garanti edilmez. Yurt başvurusu yaparken lütfen özel talepte bulunun."
+          ]
+        },
+        {
+          "question": "Q13. Belirli bir yurdu rezerve edebilir miyim?",
+          "answer": [
+            "Öğrencileri tercih ettikleri yurda yerleştirmek için elimizden geleni yapıyoruz. Lütfen ilk tercihinizi garanti ETMEDİĞİMİZİ unutmayın. Öğrenciler kampüslerine yakın bir yurda yerleştirilir. *Varışınızdan iki hafta önce, kesinleşmiş yurt konumunuzu içeren son onayı alacaksınız. Westwood kampüsü: Brockton Dorm / Century Dorm / Bundy Dorm / Mayfield Dorm. Hollywood kampüsü: Poinsettia Dorm / North Hollywood Dorm"
+          ]
+        }
+      ]
+    }
+  ]
+}

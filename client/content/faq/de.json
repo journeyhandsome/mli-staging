@@ -1,82 +1,128 @@
 {
-    "pageTitle": "häufig gestellte Fragen | Mentor Language Institute",
-    "pageDescription": "Ein I-20-Formular wird von der Schule und dem Austauschbesucherprogramm (SEVP) an Schüler ausgestellt, die an einer zertifizierten Schule aufgenommen wurden. es zeigt an, dass der Hauptzweck eines Studenten, in die Vereinigten Staaten zu kommen, das Studium ist.",
-    "title": "häufig gestellte Fragen",
+    "pageTitle": "Häufig gestellte Fragen | Mentor Language Institute",
+    "pageDescription": "Häufig gestellte Fragen zu Zulassung, Kosten, Programmen, Englischunterricht, Aufenthaltsstatus und Studierendenservice am Mentor Language Institute.",
+    "title": "Häufig gestellte Fragen",
     "types": [
       {
-        "title": "Bewerbungsprozess",
+        "title": "Zulassung",
         "lists": [
           {
-            "question": "Q1. Was ist ein I-20?",
+            "question": "Q1. Welche Unterlagen brauche ich für das I-20, und wie lange dauert es, bis ich es erhalte?",
             "answer": [
-              "Ein I-20-Formular wird von der Schule und dem Austauschbesucherprogramm (SEVP) an Schüler ausgestellt, die an einer zertifizierten Schule aufgenommen wurden. es zeigt an, dass der Hauptzweck eines Studenten, in die Vereinigten Staaten zu kommen, das Studium ist."
+              "Reichen Sie die Online-Bewerbung ein und zahlen Sie die nicht erstattungsfähige Bearbeitungsgebühr von 150 $.<br />Füllen Sie das Online-Antragsformular für das I-20 aus, das wir Ihnen zusenden, und laden Sie Folgendes hoch:<br />• Eine Kopie Ihres Reisepasses (Seite mit Foto)<br />• Einen Kontoauszug auf Ihren Namen oder den Ihres Sponsors, ausgestellt innerhalb von 3 Monaten vor Ihrem Bewerbungsdatum<br />Sobald wir Ihre Bewerbung, die erste Zahlung und Ihre Unterlagen bestätigt haben, senden wir Ihnen per E-Mail Ihr Formular I-20, Ihr Zulassungsschreiben und auf Wunsch Ihre Quittung über die SEVIS-I-901-Gebühr.<br /><br />Ihr I-20 wird per E-Mail verschickt. Wenn Sie es per FedEx erhalten möchten, fällt eine optionale Gebühr von 120 $ an. Bitte bewerben Sie sich mindestens 2 Monate vor Ihrem gewünschten Starttermin. Für Transfer-Studierende gelten andere Voraussetzungen, siehe \"<a href='https://mliesl.edu/how-to-apply/student-visa-f1/transfer-students/' target='_blank'>Wie wechsle ich als F-1-Student*in an das MLI?</a>\"."
             ]
           },
           {
-            "question": "Q2. Wie lange dauert es, bis ich mein I-20 erhalte?",
+            "question": "Q2. Wie beantrage ich ein F-1-Studentenvisum für ein Studium am MLI?",
             "answer": [
-              "Um Ihr I-20 und andere erforderliche Zulassungsdokumente auszustellen, müssen Sie die Online-Bewerbung ausfüllen und eine Bearbeitungsgebühr (dh Registrierungsgebühr) in Höhe von 150 USD zahlen. Wir müssen Folgendes erhalten: <br />1. Online-Bewerbungsformular <br />2. Kopie Ihres Reisepasses (Fotoseite) <br />3. Kopie Ihres letzten Kontoauszugs (innerhalb der letzten 3 Monate); Mindestguthaben von 18.000 $ erforderlich. <br />Wenn Sie Ihr I-20-Paket digital erhalten möchten, dauert es 2-3 Tage. Wenn Sie Ihr I-20-Paket per FedEx (Originaldokumente) erhalten möchten, dauert dies etwa 2 Wochen."
+              "Bewerben Sie sich am MLI und erhalten Sie Ihr Formular I-20. Zahlen Sie anschließend die I-901-SEVIS-Gebühr, füllen Sie das DS-160 aus und folgen Sie für Visumantrag und Interview den Anweisungen der US-Botschaft oder des US-Konsulats."
             ]
           },
           {
-            "question": "Q3. Was ist ein I-901?",
+            "question": "Q3. Wann kann ich mit dem Unterricht am MLI beginnen?",
             "answer": [
-              "Bevor Sie ein Studentenvisum beantragen oder mit einem neuen I-20 in die Vereinigten Staaten einreisen, müssen Sie von der US-Einwanderungsbehörde 350 USD für eine SEVIS-Gebühr (I-901 Student and Exchange Visitor Information System) zahlen. Sie müssen ein I-901: (eine Quittung über die SEVIS-Gebühr) vorlegen, wenn Sie bei der US-Botschaft ein Studentenvisum beantragen."
+              "Die nächsten Starttermine finden Sie im <a href='https://mliesl.edu/school-calendar/' target='_blank'>MLI-Schulkalender</a>. Die Zulassungsstelle bestätigt Ihnen, welche Termine für Ihr Programm, Ihren Campus und Ihre Einschreibungskategorie verfügbar sind. F-1-Programme haben feste Starttermine. Vacation ESL beginnt in der Regel am Montag oder, wenn der Montag ein schulfreier Feiertag ist, am Dienstag."
             ]
           },
           {
-            "question": "Q4. Was ist ein I-94?",
+            "question": "Q4. Wie bewerbe ich mich am MLI?",
             "answer": [
-              "Die I-94 (Arrival-Departure Record Card) wird vom U.S. Customs and Border Protection verwendet, um die Ankunft und Abreise von Personen, die keine US-Bürger oder rechtmäßigen ständigen Einwohner sind, in die/aus den Vereinigten Staaten zu verfolgen. Wenn Sie in die USA einreisen, gibt der US-Zoll das Datum Ihrer Einreise in die USA und Ihre Klassifizierung ein. Sie können Ihre I-94-Informationen unter dem folgenden Link abrufen.",
-              null,
-              "<a href='https://i94.cbp.dhs.gov/I94/#/home' target='_blank'>https://i94.cbp.dhs.gov/I94/#/home</a>"
+              "Wählen Sie ein Programm, einen Campus und einen Starttermin und füllen Sie dann unsere <a href='https://mliesl.edu/admission/' target='_blank'>Online-Bewerbung</a> aus. Die Zulassungsstelle teilt Ihnen mit, welche Unterlagen und Gebühren für Ihre Einschreibung gelten."
             ]
           },
           {
-            "question": "Q5. Kann ich studieren, auch wenn mein Studentenvisum abgelaufen ist?",
+            "question": "Q5. Wie wechsle ich als F-1-Student*in an das MLI?",
             "answer": [
-              "Ja, solange Sie weiterhin in den USA studieren und Ihren I-20 (SEVIS)-Aktivstatus beibehalten, können Sie umsteigen und am MLI studieren."
+              "Bewerben Sie sich am MLI und wenden Sie sich mit Ihrem aktuellen I-20 und Ihrem geplanten Starttermin an die Zulassungsstelle. Wenn Sie für einen Transfer berechtigt sind, stimmen Ihre derzeitige Schule und das MLI das SEVIS-Freigabedatum ab. Fragen Sie die Zulassungsstelle nach dem Transferformular und den Fristen Ihres Campus."
             ]
           },
           {
-            "question": "Q6. Kann ich ein Studentenvisum beantragen, wenn mein Kontoauszug weniger als 18.000 $ ausweist?",
+            "question": "Q6. Kann ich das MLI besuchen oder eine kostenlose Probestunde nehmen?",
             "answer": [
-              "Ja, du kannst. Bitte finden Sie unten die Anforderungen für Kontoauszüge. <br />ESL, Conversation, IELTS™, Business+TOEIC-Programm, Duolingo : 9,000 USD (wenn bis zu 24 Wochen der Studienzeit) <br />ESL, Conversation, IELTS™, Business+TOEIC-Programm, Duolingo : 18,000  USD (wenn bis zu 48 Wochen der Studienzeit) <br />TOEFL®-Programm: 13,500 USD (wenn bis zu 36 Wochen der Studienzeit) <br />*Der Kontoauszug muss innerhalb von 3 Monaten ausgestellt werden."
+              "Ja. Nutzen Sie die Option Free Trial auf unserer Website, um eine Probestunde anzufragen, oder wenden Sie sich an die Zulassungsstelle, um einen Campusbesuch zu vereinbaren. Wir bestätigen Ihnen Campus, Datum und Uhrzeit."
             ]
           },
           {
-            "question": "Q7. Kann ich ein Studentenvisum beantragen, wenn ich in einem anderen Land lebe?",
+            "question": "Q7. Wie alt muss ich sein, um mich am MLI einzuschreiben?",
             "answer": [
-              "Ja. Aber um Ihre Chancen auf ein Studentenvisum zu erhöhen, sollten Sie ein Studentenvisum aus Ihrem Herkunftsland beantragen."
+              "Für die regulären Englischprogramme des MLI müssen Bewerber*innen mindestens 18 Jahre alt sein."
             ]
           },
           {
-            "question": "Q8. Kann ich ein paar Wochen vor dem ersten Schultag in die USA kommen?",
+            "question": "Q8. Was ist das I-20?",
             "answer": [
-              "Ja, mit einem gültigen F1-Visum können Sie maximal 30 Tage vor Ihrem Startdatum in das Land einreisen."
+              "Das Formular I-20 wird von der Schule und dem Student and Exchange Visitor Program (SEVP) an Studierende ausgestellt, die an einer zertifizierten Schule zugelassen wurden; es bestätigt, dass der Hauptzweck ihres Aufenthalts in den USA das Studium ist."
+            ]
+          },
+          {
+            "question": "Q9. Was ist das I-901?",
+            "answer": [
+              "Bevor Sie ein Studentenvisum beantragen oder mit einem neuen I-20 in die USA einreisen, verlangt die US-Einwanderungsbehörde die Zahlung von 350 $ für die I-901-Gebühr des Student and Exchange Visitor Information System (SEVIS). Bei der Beantragung des Studentenvisums in der US-Botschaft müssen Sie das I-901 (Quittung über die SEVIS-Gebühr) vorlegen."
+            ]
+          },
+          {
+            "question": "Q10. Was ist das I-94?",
+            "answer": [
+              "Das I-94 (Arrival-Departure Record) wird von der US-Zoll- und Grenzschutzbehörde verwendet, um die Ein- und Ausreise von Personen zu erfassen, die weder US-Bürger*innen noch rechtmäßige daueraufenthaltsberechtigte Personen sind. Bei Ihrer Einreise in die USA erfasst der Zoll Ihr Einreisedatum und Ihren Aufenthaltsstatus. Ihre I-94-Informationen können Sie unter <a href='https://i94.cbp.dhs.gov/home' target='_blank'>https://i94.cbp.dhs.gov/home</a> abrufen."
+            ]
+          },
+          {
+            "question": "Q11. Kann ich studieren, auch wenn mein Studentenvisum abgelaufen ist?",
+            "answer": [
+              "Ja. Solange Sie Ihr Studium in den USA fortsetzen und Ihr I-20-Status (SEVIS) aktiv bleibt, können Sie an das MLI wechseln und dort studieren."
+            ]
+          },
+          {
+            "question": "Q12. Kann ich ein Studentenvisum beantragen, wenn mein Kontoauszug weniger als 18.000 $ ausweist?",
+            "answer": [
+              "Ja, das ist möglich. Die Anforderungen an den Kontoauszug finden Sie unten. ESL-, Conversation-, IELTS™-, Business+TOEIC-Programm, Duolingo: 9.000 $ (bei einer Studiendauer von bis zu 24 Wochen). ESL-, Conversation-, IELTS™-, Business+TOEIC-Programm, Duolingo: 18.000 $ (bei einer Studiendauer von bis zu 48 Wochen). TOEFL®-Programm: 13.500 $ (bei einer Studiendauer von bis zu 36 Wochen). *Der Kontoauszug darf nicht älter als 3 Monate sein."
+            ]
+          },
+          {
+            "question": "Q13. Kann ich ein Studentenvisum beantragen, wenn ich in einem anderen Land lebe?",
+            "answer": [
+              "Ja. Um Ihre Chancen auf ein Studentenvisum zu erhöhen, sollten Sie es jedoch in Ihrem Herkunftsland beantragen."
+            ]
+          },
+          {
+            "question": "Q14. Kann ich ein paar Wochen vor dem ersten Schultag in die USA einreisen?",
+            "answer": [
+              "Ja. Mit einem gültigen F-1-Visum können Sie höchstens 30 Tage vor Ihrem Starttermin einreisen."
             ]
           }
         ]
       },
       {
-        "title": "Finanzen",
+        "title": "Kosten",
         "lists": [
           {
-            "question": "Q1. Kann ich monatlich bezahlen?",
+            "question": "Q1. Wie viel kostet ein Studium am MLI?",
             "answer": [
-              "Ja, Sie können monatlich bezahlen, wenn Sie ein Kurzzeitstudent sind (mit Nicht-F-1-Visa wie ESTA oder Touristenvisum). Wenn Sie jedoch ein Studentenvisum beantragen, sollten Sie sich für mindestens 12 Wochen einschreiben. Andernfalls gilt Ihr I-20 nur für 4 Wochen. Nachdem Sie in die USA gekommen sind und verlängern möchten, können Sie monatlich verlängern, wenn Sie möchten. Beachten Sie jedoch, dass das Studiengebührensystem von MLI niedrigere Sätze bietet, wenn Sie sich für mehr als 12 Wochen bewerben. Bitte nutzen Sie dieses Rabattsystem."
+              "Die Studiengebühren hängen vom Programm, vom Stundenplan und von der Anzahl der Wochen ab. Fordern Sie bei der Zulassungsstelle ein detailliertes Angebot mit Ihren Wunschterminen und Ihrem Wunschcampus an. Teilen Sie uns mit, wenn die Unterkunft enthalten sein soll. Für eine Schätzung nutzen Sie unseren <a href='https://mliesl.edu/price-auto/' target='_blank'>Preisrechner</a>."
             ]
           },
           {
-            "question": "Q2. Kann ich in monatlichen Raten bezahlen, ohne den Preis für das nächste Jahr zu erhöhen?",
+            "question": "Q2. Wann sind die Studiengebühren fällig, und kann ich in Monatsraten zahlen?",
             "answer": [
-              "Ja, Sie können monatlich bezahlen, ohne den Preis zu erhöhen. Bitte fragen Sie unsere Studienberater nach weiteren Details."
+              "Ihre Rechnung zeigt das Fälligkeitsdatum und die verfügbaren Zahlungsmethoden. Sie können in Monatsraten zahlen (Zahlung am Ende jedes Moduls oder alle 4 Wochen). Fragen Sie vor der Einschreibung bei der Zulassungsstelle nach den Ratenzahlungsoptionen für Ihre Einschreibungsart."
             ]
           },
           {
-            "question": "Q3. Kann ich ein Stipendium bekommen?",
+            "question": "Q3. Was passiert, wenn ich storniere, das Studium abbreche oder meinen Starttermin verschieben muss?",
             "answer": [
-              "Nein, wir bieten keine Stipendien an, aber wir sind sehr erschwinglich. Unsere Nachmittags- und Abendprogramme sind günstiger als die Vormittagsprogramme."
+              "Wenden Sie sich an die Zulassungsstelle, sobald sich Ihre Pläne ändern. Ihr Einschreibungsvertrag erläutert die Stornierungs- und Erstattungsbedingungen. Die Zulassungsstelle kann Ihnen den Betrag, falls vorhanden, bestätigen und sagen, ob Sie auf einen späteren Starttermin wechseln können."
+            ]
+          },
+          {
+            "question": "Q4. Kann ich monatlich zahlen?",
+            "answer": [
+              "Ja, Sie können einen Ratenzahlungsplan einrichten und alle 4 Wochen zahlen.<br />Sie können sich auch für einen längeren Zeitraum einschreiben, um von unseren ermäßigten Langzeitpreisen zu profitieren, und trotzdem alle 4 Wochen zahlen."
+            ]
+          },
+          {
+            "question": "Q5. Kann ich ein Stipendium erhalten?",
+            "answer": [
+              "Nein, wir bieten keine Stipendien an, aber unsere Preise sind sehr günstig. Unsere Nachmittags- und Abendprogramme sind günstiger als die Vormittagsprogramme."
             ]
           }
         ]
@@ -85,235 +131,276 @@
         "title": "Programme",
         "lists": [
           {
-            "question": "Q1. Ist es möglich, das Programm innerhalb der Schule zu ändern, wenn ich mich dafür entscheide?",
+            "question": "Q1. Welche Englischprogramme bietet das MLI an?",
             "answer": [
-              "Ja, mit Beratung durch einen Lehrer können Sie Ihr Programm zu Beginn jedes Starttermins ändern."
+              "Wir bieten General ESL und Conversation sowie Prüfungsvorbereitung und weitere Optionen an. Nennen Sie uns Ihr aktuelles Niveau, Ihre Ziele und Ihren Wunschcampus, damit wir Ihnen bei der Auswahl helfen können."
             ]
           },
           {
-            "question": "Q2. Wie lange dauert es, bis ich mein TOEFL®︎/IELTS™️-Zielergebnis erhalte?",
+            "question": "Q2. An welchen Tagen und zu welchen Zeiten findet der Unterricht statt?",
             "answer": [
-              "Normalerweise dauert es etwa 9 Monate, um eine Punktzahl von 90 beim TOEFL®︎/7 bei IELTS™️ zu erreichen, oder 12 Monate, um 100 TOEFL®︎-Punktzahl/7,5 IELTS™️-Punktzahl zu erreichen."
+              "Der Vormittags-ESL-Unterricht findet in der Regel von Montag bis Donnerstag, 9:00–13:15 Uhr, statt. Der Nachmittags-Conversation-Unterricht findet in der Regel von Montag bis Donnerstag, 13:45–18:00 Uhr, statt. Wenn angeboten, findet der Abend-Conversation-Unterricht montags und mittwochs von 18:30 bis 22:45 Uhr statt. Bitte bestätigen Sie Ihren Stundenplan und Ihre Wochenstunden mit der Zulassungsstelle."
             ]
           },
           {
-            "question": "Q3. Kann ich ein Austauschprogramm machen?",
+            "question": "Q3. Können sich Anfänger*innen einschreiben? Wie wird mein Niveau bestimmt?",
             "answer": [
-              "Nein, wir haben kein Austauschprogramm, bei dem Sie Ihre Zeit hier von Ihrem Studienjahr in Ihrem Land abziehen können. Sie können jedoch Englischunterricht bei uns nehmen und in einer Gastfamilie oder einem Wohnheim wohnen. Außerdem können Sie an außerschulischen Aktivitäten teilnehmen und ähnliche Erfahrungen sammeln wie bei Austauschprogrammen."
+              "Ja. General ESL umfasst eine Anfängerstufe. Mit einem Einstufungstest ordnen wir Sie einer Klasse zu, die zu Ihrem aktuellen Englischniveau passt."
             ]
           },
           {
-            "question": "Q4. Bekomme ich ein Zertifikat?",
+            "question": "Q4. Bietet das MLI Vorbereitungskurse für TOEFL, IELTS oder TOEIC an?",
             "answer": [
-              "Ja. Nach Abschluss des Studiums am MLI erhalten Sie ein Abschluss- bzw. Teilnahmezertifikat."
+              "Das MLI bietet Vorbereitungskurse für TOEFL und IELTS sowie ein Business-plus-TOEIC-Programm an. Fragen Sie die Zulassungsstelle, welche Kurse an Ihrem Campus verfügbar sind und welches Englischniveau Sie für die Teilnahme benötigen."
             ]
           },
           {
-            "question": "Q5. Kann ich nach Abschluss meines Studiums am MLI ohne TOEFL®︎- oder IELTS™️-Ergebnis an ein College in den USA wechseln?",
+            "question": "Q5. Kann ich nach meinem Studium am MLI ohne TOEFL®- oder IELTS™-Ergebnis an ein US-College wechseln?",
             "answer": [
-              "Ja, wenn Sie unser High Intermediate ESL-Programm absolvieren, können Sie an bestimmte Partnerhochschulen oder -universitäten wechseln. Weitere Informationen finden Sie unter dem folgenden Link: <br /><a href='/de/going-to-college'>https://mliesl.edu/de/going-to-college</a>"
+              "Ja. Das MLI hat Pathway-Vereinbarungen mit ausgewählten Partner-Colleges und -Universitäten. Wenn Sie unser High-Intermediate-ESL-Programm abschließen, akzeptieren einige Partner dies als Nachweis der Englischkenntnisse. Die übrigen Zulassungsvoraussetzungen legt jede Hochschule selbst fest. Das MLI bietet außerdem eine Beratung an, die Sie beim Wechsel unterstützt. <a href='https://mliesl.edu/going-to-college/' target='_blank'>Weitere Informationen zum Wechsel an ein College</a>."
             ]
           },
           {
-            "question": "Q6. Wie groß ist die durchschnittliche Klassengröße?",
+            "question": "Q6. Kann ich online am Unterricht teilnehmen?",
             "answer": [
-              "Die durchschnittliche Klassengröße beträgt 10 Schüler."
+              "Die regulären Gruppenprogramme des MLI finden in Präsenz an unseren Campussen in Los Angeles statt. Wenn Sie Online-Einzelunterricht suchen, fragen Sie die Zulassungsstelle nach der aktuellen Verfügbarkeit."
+            ]
+          },
+          {
+            "question": "Q7. Wo befinden sich die Campusse des MLI, und wie wähle ich zwischen ihnen?",
+            "answer": [
+              "Das MLI hat zwei Campusse in Los Angeles. <a href='https://mliesl.edu/westwood/' target='_blank'>Westwood</a> liegt in der Nähe der UCLA, <a href='https://mliesl.edu/hollywood/' target='_blank'>Hollywood</a> in der Nähe der Metro-Station Hollywood/Highland. Nennen Sie uns Ihr Wunschprogramm und Ihren Wunschstundenplan, dann helfen wir Ihnen beim Vergleich der Campusse."
+            ]
+          },
+          {
+            "question": "Q8. Kann ich innerhalb der Schule das Programm wechseln, wenn ich das möchte?",
+            "answer": [
+              "Ja, nach Rücksprache mit einer Lehrkraft können Sie zu jedem Starttermin das Programm wechseln."
+            ]
+          },
+          {
+            "question": "Q9. Wie lange dauert es, bis ich mein Ziel im TOEFL®/IELTS™ erreiche?",
+            "answer": [
+              "In der Regel dauert es etwa 9 Monate, um 90 Punkte im TOEFL® / 7 im IELTS™ zu erreichen, oder 12 Monate für 100 Punkte im TOEFL® / 7,5 im IELTS™."
+            ]
+          },
+          {
+            "question": "Q10. Kann ich an einem Austauschprogramm teilnehmen?",
+            "answer": [
+              "Nein, wir haben kein Austauschprogramm, bei dem die Zeit hier auf Ihr Studienjahr in Ihrem Heimatland angerechnet wird. Sie können aber bei uns Englischkurse besuchen und in einer Gastfamilie oder einem Studentenwohnheim wohnen. Außerdem können Sie an Freizeitaktivitäten nach dem Unterricht teilnehmen und so eine ähnliche Erfahrung wie bei einem Austauschprogramm machen."
+            ]
+          },
+          {
+            "question": "Q11. Erhalte ich ein Zertifikat?",
+            "answer": [
+              "Ja. Nach Abschluss Ihres Studiums am MLI erhalten Sie ein Abschluss- oder Teilnahmezertifikat."
+            ]
+          },
+          {
+            "question": "Q12. Wie groß sind die Klassen durchschnittlich?",
+            "answer": [
+              "Die durchschnittliche Klassengröße beträgt 10 Studierende."
             ]
           }
         ]
       },
       {
-        "title": "Lehrer",
+        "title": "Englischunterricht",
         "lists": [
           {
-            "question": "Q1. Sind MLI-Lehrer Muttersprachler?",
+            "question": "Q1. Sind die Lehrkräfte des MLI Muttersprachler*innen?",
             "answer": [
-              "Ja, unsere Lehrer sind englische Muttersprachler. Darüber hinaus sind MLI-Lehrer Hochschulabsolventen und verfügen über mindestens 3 Jahre Unterrichtserfahrung."
+              "Ja, unsere Lehrkräfte sind englische Muttersprachler*innen. Außerdem haben die Lehrkräfte des MLI einen Hochschulabschluss und mindestens 3 Jahre Unterrichtserfahrung."
+            ]
+          },
+          {
+            "question": "Q2. Sind die Lehrbücher in den Studiengebühren enthalten?",
+            "answer": [
+              "Nein. Die Lehrbücher werden separat berechnet. Studierende können sie selbst oder an der Schule kaufen. Die Lehrbücher kosten je nach Programm zwischen 90 $ und 230 $ pro 12 Wochen. Fragen Sie die Zulassungsstelle nach den Materialien Ihrer Klasse und den Ausleihoptionen."
+            ]
+          },
+          {
+            "question": "Q3. Kann ich die Bücher ausleihen, statt sie zu kaufen?",
+            "answer": [
+              "Ja, Sie können Ihre Bücher für 6 $ pro Buch und Woche ausleihen."
+            ]
+          },
+          {
+            "question": "Q4. Kann ich die Bücher vor Programmbeginn online kaufen?",
+            "answer": [
+              "Ja, einige Bücher sind online erhältlich, die MLI-eigenen Bücher werden jedoch nur am MLI verkauft."
             ]
           }
         ]
       },
       {
-        "title": "Studenten-Status",
+        "title": "Aufenthaltsstatus",
         "lists": [
           {
-            "question": "Q1. Wenn ein Student ein ESTA- oder Touristenvisum hat, wie viele Stunden darf er pro Woche lernen? Bieten Sie einen Kurs für ESTA- oder Touristenvisum-Studenten an?",
+            "question": "Q1. Kann ich während eines Aufenthalts in den USA mit ESTA oder Touristenvisum einen kurzen Englischkurs belegen?",
             "answer": [
-              "ESTA- oder Touristenvisum-Studenten können nicht mehr als 18 Stunden pro Woche lernen. MLI bietet das Vacation ESL-Programm an, das von Montag bis Donnerstag für insgesamt 15,8 Stunden stattfindet."
+              "Wenn Sie ESTA oder ein Touristenvisum (B1/B2) haben, können Sie sich für unser Teilzeitprogramm Vacation ESL (16 Stunden pro Woche) einschreiben. Bitte kontaktieren Sie uns für weitere Informationen."
             ]
           },
           {
-            "question": "Q2. Kann ich während meines Studiums am MLI Urlaub machen?",
+            "question": "Q2. Kann ich innerhalb der USA in den F-1-Studentenstatus wechseln? Kann das MLI helfen?",
             "answer": [
-              "Ja, wenn Sie länger als 24 Wochen am MLI studieren, haben Sie Anspruch auf einen 4- oder 8-wöchigen Urlaub."
+              "Je nach Ihrem aktuellen Status können Sie möglicherweise innerhalb der USA bei der USCIS einen Statuswechsel (Formular I-539) beantragen. Das MLI arbeitet mit einem auf dieses Gebiet spezialisierten Anwalt zusammen, der Sie beim Antrag unterstützen kann. Fragen Sie die Zulassungsstelle des MLI nach dem I-20 und dem zeitlichen Ablauf. Wenn Ihr aktueller Status das geplante Studium nicht erlaubt, warten Sie die Genehmigung der USCIS ab, bevor Sie damit beginnen."
             ]
           },
           {
-            "question": "Q3. Kann ich kürzer oder länger als 8 Wochen Urlaub nehmen?",
+            "question": "Q3. Wie lange kann ich am MLI studieren, und was ist die kürzeste Einschreibungsdauer?",
             "answer": [
-              "Ja, Sie können zwischen 4-wöchigem oder 8-wöchigem Urlaub wählen."
+              "Sie können höchstens 3 Jahre am MLI studieren. Einige Optionen für Studierende, die kein F-1-Visum benötigen, beginnen ab einer Woche. Die Mindestdauer für F-1-Studierende und die Zeit, die für den Abschluss eines Niveaus oder Programms nötig ist, sind unterschiedlich. Fragen Sie die Zulassungsstelle nach Ihrem Wunschkurs und Ihren Wunschterminen."
             ]
           },
           {
-            "question": "Q4. Kann ich das Programm verkürzen und an eine andere Schule wechseln?",
+            "question": "Q4. Darf ich während meines Studiums mit F-1-Status in den USA arbeiten?",
             "answer": [
-              "Ja, das können Sie, aber wenn Sie das Programm verkürzen, müssen Sie innerhalb von 15 Tagen nach Ende Ihres Programms wechseln, solange Sie die Anwesenheits- und akademischen Anforderungen erfüllen."
+              "Studierende mit F-1-Visum dürfen in der Regel während der Vorlesungszeit bis zu 20 Stunden pro Woche auf dem Campus ihrer Schule arbeiten."
             ]
           },
           {
-            "question": "Q5. Was ist eine Gnadenfrist?",
+            "question": "Q5. Können mein*e Ehepartner*in oder meine Kinder mich mit einem F-2-Visum in die USA begleiten?",
             "answer": [
-              "Nachfristen sind Zeiträume, die Schülern eingeräumt werden, um sich um bestimmte Ereignisse zu kümmern, z. B. den Schulwechsel, die Rückkehr in Ihr Land und die Änderung Ihres Status. Wie viele Tage der Nachfrist gewährt werden, hängt von Ihrem Status und der Dauer Ihres Studiums am MLI ab. Bitte fragen Sie Ihren Studienberater nach weiteren Informationen."
+              "Ihr*e Ehepartner*in und unverheiratete Kinder unter 21 Jahren können ein F-2-Visum beantragen. Fragen Sie die Zulassungsstelle des MLI nach einem eigenen Formular I-20 für jede abhängige Person und nach den benötigten Unterlagen. Für F-2-Angehörige fällt keine separate I-901-SEVIS-Gebühr an."
             ]
           },
           {
-            "question": "Q6. Kann ich mein F-1-Visum in den USA verlängern?",
+            "question": "Q6. Kann ich am MLI Englischkurse belegen, wenn ich bereits den F-2-Status habe?",
             "answer": [
-              "Nein, Sie können Ihr F-1-Visum nur außerhalb der USA verlängern. Es ist möglich, ein F-1-Visum in einem anderen Land als Ihrem Heimatland zu verlängern. Das US-Außenministerium empfiehlt jedoch, dass Sie Ihr Visum bei der US-Botschaft oder dem US-Konsulat in Ihrem Land erneuern."
+              "F-2-Angehörige dürfen sich in der Regel an einer zugelassenen Schule für ein Studium mit weniger als Vollzeitumfang einschreiben. Nennen Sie der Zulassungsstelle des MLI Ihren Status und Ihren Wunschkurs, damit wir die verfügbaren Teilzeitoptionen und Wochenstunden bestätigen können."
             ]
           },
           {
-            "question": "Q7. Kann mir MLI bei der Bearbeitung einer STATUSÄNDERUNG / STATUSVERLÄNGERUNG helfen? (I-539)",
+            "question": "Q7. Kann ich während meines Studiums am MLI Urlaub nehmen?",
             "answer": [
-              "Ja, MLI hat einen auf diesen Bereich spezialisierten Anwalt, der Ihnen bei der Beantragung einer Statusänderung behilflich sein kann."
+              "Ja. Nachdem Sie Ihre ersten 24 Wochen am MLI abgeschlossen und die Voraussetzungen erfüllt haben (Leistungsanforderungen sowie Mindestanwesenheit), müssen Sie sich für die darauffolgende Session anmelden."
             ]
           },
           {
-            "question": "Q8. Wie lange kann ich an Ihrer Schule studieren?",
+            "question": "Q8. Kann ich einen kürzeren oder längeren Urlaub als 8 Wochen nehmen?",
             "answer": [
-              "Sie können maximal 3 Jahre am MLI studieren."
+              "Ja, Sie können zwischen 4 und 8 Wochen Urlaub wählen."
             ]
           },
           {
-            "question": "Q9. Wie lange kann ich in den Vereinigten Staaten bleiben, nachdem ich meinen Kurs beendet habe?",
+            "question": "Q9. Kann ich das Programm verkürzen und an eine andere Schule wechseln?",
             "answer": [
-              "Solange Sie Ihr Programm mit gutem akademischem und Anwesenheitsstatus abschließen, haben Sie maximal 60 Tage Zeit, um die USA nach Abschluss Ihres Programms zu verlassen."
+              "Ja, das ist möglich. Wenn Sie das Programm verkürzen, müssen Sie jedoch innerhalb von 15 Tagen nach Programmende wechseln, sofern Sie die Anwesenheits- und Leistungsanforderungen erfüllen."
             ]
           },
           {
-            "question": "Q10. Kann ich eine Sozialversicherungsnummer bekommen?",
+            "question": "Q10. Was ist die Grace Period (Karenzzeit)?",
             "answer": [
-              "Unglücklicherweise nicht. Wenn Sie jedoch ein OPT erhalten, können Sie eine Sozialversicherungsnummer erhalten."
+              "Die Grace Period ist der Zeitraum, in dem ein*e F-1-Student*in nach Programmende in den USA bleiben darf, um die Ausreise vorzubereiten oder einen rechtmäßigen Status beizubehalten (zum Beispiel durch einen Wechsel an eine andere Schule oder einen Antrag auf Statuswechsel).<br />• Programm abgeschlossen: 60 Tage<br />• Abbruch mit Genehmigung des DSO des MLI: 15 Tage<br />• Status nicht aufrechterhalten (z. B. zu geringe Anwesenheit): keine Grace Period, Sie müssen sofort ausreisen<br />Während der Grace Period dürfen Sie nicht am Unterricht teilnehmen. Bitte sprechen Sie vor Ende Ihres Programms mit unserem DSO."
             ]
           },
           {
-            "question": "Q11. Kann ich mit meinem Studentenvisum arbeiten?",
+            "question": "Q11. Kann ich mein F-1-Visum in den USA verlängern?",
             "answer": [
-              "Unglücklicherweise nicht. Wenn Sie ein F-1-Visum haben, können Sie nicht außerhalb des Campus arbeiten, es sei denn, Sie haben eine Genehmigung des U.S. Department of Homeland Security (USDHS). Studenten mit einem Studentenvisum dürfen maximal 20 Stunden pro Woche an ihrer Schule arbeiten."
+              "Nein, Sie können Ihr F-1-Visum nur außerhalb der USA erneuern. Eine Erneuerung ist auch in einem anderen Land als Ihrem Heimatland möglich. Das US-Außenministerium empfiehlt jedoch, das Visum bei der US-Botschaft oder dem US-Konsulat in Ihrem Heimatland zu erneuern. Beachten Sie, dass Sie in den USA bleiben und Ihr Studium unter Wahrung Ihres Status fortsetzen können, solange Sie ein gültiges I-20 haben und in einem Vollzeitprogramm eingeschrieben sind, auch wenn Ihr Visum abgelaufen ist."
             ]
           },
           {
-            "question": "Q12. Bekomme ich am Ende des Kurses meine Green Card?",
+            "question": "Q12. Wie lange darf ich nach Abschluss meines Kurses in den USA bleiben?",
             "answer": [
-              "Unglücklicherweise nicht. Bitte überprüfen Sie die Zulassungsvoraussetzungen für eine dauerhafte Aufenthaltserlaubnis.",
-              "<a href='https://www.usa.gov/green-cards' target='_blank'>https://www.usa.gov/green-cards</a>"
+              "Wenn Sie Ihr Programm mit guten Leistungen und guter Anwesenheit abschließen, haben Sie nach Programmende höchstens 60 Tage Zeit, die USA zu verlassen."
+            ]
+          },
+          {
+            "question": "Q13. Kann ich eine Social Security Number erhalten?",
+            "answer": [
+              "Leider nein. Wenn Sie jedoch eine OPT erhalten, können Sie eine Social Security Number beantragen."
+            ]
+          },
+          {
+            "question": "Q14. Kann ich am Ende des Kurses eine Green Card erhalten?",
+            "answer": [
+              "Leider nein. Bitte informieren Sie sich über die <a href='https://www.usa.gov/green-card-permanent-resident-immigrant-visa' target='_blank'>Voraussetzungen für einen dauerhaften Aufenthalt</a>."
             ]
           }
         ]
       },
       {
-        "title": "Textbücher",
+        "title": "Studierendenservice",
         "lists": [
           {
-            "question": "Q1. Kann ich die Bücher ausleihen, anstatt sie zu kaufen?",
+            "question": "Q1. Kann mir das MLI bei der Suche nach einem Wohnheim oder einer Gastfamilie helfen?",
             "answer": [
-              "Ja, Sie können Ihre Bücher für jeweils 6 USD pro Woche ausleihen."
+              "Ja. Unser Unterkunftspartner U.S. Support Services Inc. vermittelt Studentenwohnheime und Gastfamilien in der Nähe jedes Campus. Teilen Sie uns Ihren Campus, Ihre Termine und Ihre Zimmerwünsche mit, damit wir Verfügbarkeit und Preise prüfen können. Weitere Informationen finden Sie auf <a href='https://usssinc.net/' target='_blank'>der Website von U.S. Support Services</a>."
             ]
           },
           {
-            "question": "Q2. Kann ich die Bücher online kaufen, bevor ich mein Programm beginne?",
+            "question": "Q2. Können Sie eine Abholung vom Flughafen Los Angeles (LAX) organisieren?",
             "answer": [
-              "Ja, es ist möglich, einige Bücher online zu finden, aber die MLI-Originalbücher werden nur bei MLI verkauft."
+              "Unser Unterkunftspartner U.S. Support Services Inc. kann eine Abholung vom LAX organisieren. Fragen Sie vor der Buchung nach Verfügbarkeit, Gebühren und den Flugdaten, die Sie angeben müssen."
             ]
           },
           {
-            "question": "Q3. Beinhaltet der Unterricht Lehrbuchgebühren?",
+            "question": "Q3. Welche Aktivitäten oder Veranstaltungen bieten Sie an?",
             "answer": [
-              "Die Studiengebühr beinhaltet KEINE Lehrbücher. Die Schüler können Lehrbücher selbst oder in der Schule kaufen. Die Lehrbücher kosten je nach Programm zwischen 90 und 230 USD pro 12 Wochen."
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Studenten Service",
-        "lists": [
-          {
-            "question": "Q1. Stellt MLI eine Unterkunft zur Verfügung?",
-            "answer": [
-              "Ja, MLI hat ein Partnerunternehmen, U.S. Support Services Inc., das Schlafsäle und Gastfamilienunterkünfte in der Nähe jedes Campus anbietet. Weitere Einzelheiten finden Sie auf ihrer Website. <a href='https://usssinc.net' target='_blank'>https://usssinc.net</a>"
+              "Das MLI bietet akademische Aktivitäten und Freizeitaktivitäten an, die jeden Monat wechseln. Zu den akademischen Aktivitäten gehören College-Besuche, Hausaufgabenhilfe, Museumsbesuche und mehr. Zu den Freizeitaktivitäten gehören Wandern, Disneyland, Universal Studios usw. Informationen zu kommenden Veranstaltungen, zur Anmeldung und zu eventuellen Kosten finden Sie im Aktivitätenkalender oder unter info@mliesl.edu."
             ]
           },
           {
-            "question": "Q2. Bieten Sie eine Krankenversicherung an?",
+            "question": "Q4. Bieten Sie eine Krankenversicherung an?",
             "answer": [
-              "Ja, unser Partner bietet eine Krankenversicherung für MLI-Studenten an. Bitte besuchen Sie den Link: <a href='https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php' target='_blank'>https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php</a>",
-              "Wir empfehlen allen unseren Studenten dringend, sich zu versichern, da die Gesundheitskosten in den USA sehr hoch sind"
+              "Ja, unser Partner bietet eine Krankenversicherung für MLI-Studierende an. Bitte besuchen Sie <a href='https://www.internationalstudentinsurance.com/schools/mentor-language-institute.php' target='_blank'>International Student Insurance</a>. Wir empfehlen allen Studierenden dringend, sich zu versichern, da die Gesundheitskosten in den USA sehr hoch sind."
             ]
           },
           {
-            "question": "Q3. Ist es möglich, mit einem Studentenvisum einen Führerschein zu machen?",
+            "question": "Q5. Kann ich mit einem Studentenvisum einen Führerschein machen?",
             "answer": [
-              "Ja, es ist möglich, mit Ihrem F-1-Visum einen gültigen Führerschein zu erhalten, sofern Sie die schriftliche und die Fahrprüfung bei der DMV bestehen:<a href='https://www.dmv.ca.gov/portal/dmv/detail/dl/dl_info#two500' target='_blank'>https://www.dmv.ca.gov/portal/dmv/detail/dl/dl_info#two500</a>"
+              "Ja, mit Ihrem F-1-Visum können Sie einen gültigen Führerschein erhalten, sofern Sie die theoretische und die praktische Prüfung beim DMV bestehen: <a href='https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/' target='_blank'>Informationen des DMV Kalifornien</a>."
             ]
           },
           {
-            "question": "Q4. Können Sie mir helfen, aufs College zu wechseln?",
+            "question": "Q6. Gibt es Parkplätze für Studierende auf dem Campus?",
             "answer": [
-              "Ja, das MLI bietet Beratungsdienste an, die Ihnen beim Übergang zum College helfen. Weitere Informationen finden Sie unter dem folgenden Link. <br /><a href='/de/going-to-college'>https://mliesl.edu/de/going-to-college/</a>"
+              "Ja. Campus Westwood: 10,70 $ für 4,5 Stunden mit Validierung der Schule. Campus Hollywood: 6,00 $ für 5 Stunden mit Validierung der Schule."
             ]
           },
           {
-            "question": "Q5. Haben Sie auf dem Campus Parkplätze für Studenten?",
+            "question": "Q7. Wie erhalte ich eine Studierendenermäßigung für die TAP-Karte (Bus, Metro)?",
             "answer": [
-              "Ja, <br />Westwood Campus: 8,40 $ für 4,5 Stunden mit Schulvalidierung. <br />Hollywood Campus: 6,00 $ für 4,5 Stunden mit Schulvalidierung."
-            ]
-          },
-          {
-            "question": "Q6. Wie bekomme ich einen Studentenrabatt für eine TAP-Karte (Bus, U-Bahn)?",
-            "answer": [
-              "Um 50 % Studentenrabatt auf Ihre TAP-Karte zu erhalten, folgen Sie den Anweisungen auf dieser Website: <a href='https://www.taptogo.net/Reduced_Fare#college'>https://www.taptogo.net/Reduced_Fare#college. </a>"
-            ]
-          },
-          {
-            "question": "Q7. Welche Art von Aktivitäten oder Veranstaltungen bieten Sie an?",
-            "answer": [
-              "MLI bietet sowohl akademische als auch unterhaltsame außerschulische Aktivitäten an. Zu den akademischen Aktivitäten gehören College-Besuche, Hausaufgabenhilfe, Museumsbesuche und mehr. Zu den außerschulischen Aktivitäten gehören Wandern, Disneyland, Universal Studios usw. Für eine Liste der monatlichen Aktivitäten wenden Sie sich bitte an info@mliesl.edu."
+              "Um 50 % Studierendenermäßigung auf Ihre TAP-Karte zu erhalten, folgen Sie den Anweisungen auf der <a href='https://www.taptogo.net/Reduced_Fare#college' target='_blank'>TAP-Seite für Ermäßigte Fahrpreise</a>."
             ]
           },
           {
             "question": "Q8. Kann ich in der Gastfamilie ein eigenes Badezimmer bekommen?",
             "answer": [
-              "Es ist sehr schwierig, ein eigenes Badezimmer in Ihrer Gastfamilie zu bekommen. Wir haben jedoch einige Gastfamilien, die ein eigenes Badezimmer zur Verfügung stellen. Bitte machen Sie eine spezielle Anfrage, wenn Sie sich für eine Gastfamilie bewerben. Beachten Sie, dass unsere Schlafsäle über ein eigenes Badezimmer verfügen."
+              "Ein eigenes Badezimmer in einer Gastfamilie zu bekommen, ist sehr schwierig. Einige Gastfamilien bieten jedoch ein eigenes Badezimmer an. Bitte geben Sie bei der Anmeldung für die Gastfamilie einen entsprechenden Sonderwunsch an. Hinweis: Unsere Studentenwohnheime haben Optionen mit eigenem Badezimmer."
             ]
           },
           {
             "question": "Q9. Kann ich eine vegetarische Gastfamilie bekommen?",
             "answer": [
-              "Ja, wir haben Familien in Westwood und Hollywood, die vegetarische Mahlzeiten zubereiten können. Bitte machen Sie eine spezielle Anfrage, wenn Sie sich für eine Gastfamilie bewerben."
+              "Ja, wir haben Gastfamilien, die vegetarische Mahlzeiten zubereiten können. Bitte geben Sie bei der Anmeldung für die Gastfamilie einen entsprechenden Sonderwunsch an."
             ]
           },
           {
             "question": "Q10. Wie weit ist die Gastfamilie von der Schule entfernt?",
             "answer": [
-              "Ungefähr 30 - 60 Minuten mit öffentlichen Verkehrsmitteln."
+              "Etwa 30–60 Minuten mit öffentlichen Verkehrsmitteln."
             ]
           },
           {
-            "question": "Q11. Wie weit ist der Wohnheimstandort von der Schule entfernt?",
+            "question": "Q11. Wie weit sind die Wohnheime von der Schule entfernt?",
             "answer": [
-              "Etwa 10 - 30 Minuten zu Fuß oder mit öffentlichen Verkehrsmitteln."
+              "Etwa 10–30 Minuten zu Fuß oder mit öffentlichen Verkehrsmitteln."
             ]
           },
           {
-            "question": "Q12. Wie viele Badezimmer sind in den Schlafsälen? Ist ein eigenes Badezimmer vorhanden?",
+            "question": "Q12. Wie viele Badezimmer gibt es in den Wohnheimen? Gibt es ein eigenes Badezimmer?",
             "answer": [
-              "Die Anzahl der Badezimmer hängt vom Schlafsaal ab. Es besteht die Möglichkeit, ein eigenes Bad zu bekommen, wenn Sie ein privates Schlafzimmer haben, aber dies hängt von der Verfügbarkeit des Schlafsaals ab. Es ist nicht garantiert. Bitte stellen Sie bei der Bewerbung für das Wohnheim einen gesonderten Antrag."
+              "Die Anzahl der Badezimmer hängt vom Wohnheim ab. Mit einem Einzelzimmer ist ein eigenes Badezimmer möglich, dies hängt aber von der Verfügbarkeit im Wohnheim ab und ist nicht garantiert. Bitte geben Sie bei der Anmeldung für das Wohnheim einen entsprechenden Sonderwunsch an."
             ]
           },
           {
             "question": "Q13. Kann ich ein bestimmtes Wohnheim buchen?",
             "answer": [
-              "Wir tun unser Bestes, um Studenten in ihrem bevorzugten Wohnheim unterzubringen. Bitte beachten Sie, dass wir NICHT garantieren, dass Sie Ihre erste Wahl erhalten. Die Schüler werden in einem Wohnheim in der Nähe ihres Campus untergebracht. <br />*Zwei Wochen vor Ihrer Ankunft erhalten Sie eine endgültige Bestätigung mit Ihrem bestätigten Wohnheimstandort. <br />Westwood Campus: Brockton / Centruy City / Bundy / Mayfield <br />Hollywood Campus: Poinsettia/ North Hollywood"
+              "Wir tun unser Bestes, um Studierende in ihrem Wunschwohnheim unterzubringen. Bitte beachten Sie, dass wir Ihre erste Wahl NICHT garantieren. Studierende werden in einem Wohnheim in der Nähe ihres Campus untergebracht. *Zwei Wochen vor Ihrer Ankunft erhalten Sie eine endgültige Bestätigung mit der Adresse Ihres Wohnheims. Campus Westwood: Brockton Dorm / Century Dorm / Bundy Dorm / Mayfield Dorm. Campus Hollywood: Poinsettia Dorm / North Hollywood Dorm"
             ]
           }
         ]
