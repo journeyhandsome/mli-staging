@@ -12,7 +12,7 @@ Please download the brochure using the links below.
 <br />
 ■ Price & Enrollment Package
 <br />
-<a href="https://mliesl.edu/documents/brochure/2027 MLI Info Pack updated_11.10.26 Fillable.pdf" target="_blank">https://mliesl.edu/documents/brochure/2027 MLI Info Pack updated_11.10.26 Fillable.pdf</a>
+<a href="https://mliesl.edu/documents/brochure/2027 MLI Info Pack 12.11.2026 fillable.pdf" target="_blank">https://mliesl.edu/documents/brochure/2027 MLI Info Pack 12.11.2026 fillable.pdf</a>
 <br />
 <br />
 ■ MLI Activity Brochure
