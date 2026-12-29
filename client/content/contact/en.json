@@ -874,35 +874,6 @@
       "isRequired": true
     },
     {
-      "type": "radio",
-      "name": "student_status",
-      "label": "What best describes your current situation?",
-      "helperText": "This helps us send you the right information about your visa and enrollment options.",
-      "selection": [
-        {
-          "value": "overseas",
-          "label": "I live outside the U.S. and plan to come to the U.S. to study"
-        },
-        {
-          "value": "transfer",
-          "label": "I'm in the U.S. on an F-1 student visa and want to transfer from another school"
-        },
-        {
-          "value": "cos",
-          "label": "I'm in the U.S. on a different visa (e.g., B-2, J-1, H-4) and want to change to an F-1 student visa"
-        },
-        {
-          "value": "regular",
-          "label": "I'm in the U.S. and don't need a student visa (e.g., U.S. citizen, green card holder)"
-        },
-        {
-          "value": "other",
-          "label": "I'm not sure / Other"
-        }
-      ],
-      "isRequired": true
-    },
-    {
       "type": "text",
       "name": "phone",
       "label": "Phone Number / WhatsApp Number",
