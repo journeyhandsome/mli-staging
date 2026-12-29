@@ -13,6 +13,7 @@ class Contacts extends Model
     'phone',
     'phone_call',
     'country',
+    'student_status',
     'campus',
     'time_to_start',
     'media',
