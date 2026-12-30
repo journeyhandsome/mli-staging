@@ -54,7 +54,8 @@ class ContactController extends Controller
                 Mail::send('emails.contact', ["data" => $contact, "language" => $language], function($message) use ($language)
                 {
                     $to_name = env('APP_NAME');
-                    $to_email = "contact@mliesl.edu";
+                    // $to_email = "contact@mliesl.edu";
+                    $to_email = "jeneline59@gmail.com";
                     $subject = 'Inquiry [' . global_lang_description($language) .']';
 
                     $message->to($to_email, $to_name)->subject($subject);
