@@ -6,6 +6,8 @@ Email: {{ $data['email'] }}
 <?=nl2br("\r\n")?>
 Country: {{ $data['country'] }}
 <?=nl2br("\r\n")?>
+Student Status: {{ $data['student_status'] }}
+<?=nl2br("\r\n")?>
 Phone: {{ $data['phone'] }}
 {!! '<br>' !!}
 Should MLI Call? {{ ($data['phone_call'] == 1) ? 'Yes' : 'No' }}
